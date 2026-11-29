@@ -1,0 +1,30 @@
+RoutedMidi v0.1.0 · Build 10 · 17.11.2026 15:45 · Pre-Alpha (Phase 1)
+Testplan Reaper · Phase 1 · Zeiten = Schweizer Zeit
+
+Ziel: Prüfen, ob das VST3 in Reaper läuft und MIDI-Befehle sauber an das DNAfx GiT Pro gehen.
+Testsetup (Protokoll, Stand 17.11.2026):
+- DAW: Reaper
+- Interface: PreSonus StudioLive 16.0.2
+- Signalweg: Reaper (RoutedMidi) > USB > StudioLive > MIDI-Kabel > DNAfx Git Pro (MIDI IN)
+- Kabel fehlen aktuell, Test wird später durchgeführt
+- Vor dem Test: In Reaper unter Optionen > MIDI-Geräte den MIDI-Ausgang des StudioLive aktivieren (nicht das Gerät selbst)
+- Offen: Ob das StudioLive 16.0.2 einen MIDI-Ausgang am Gerät hat und Windows ihn als USB-MIDI-Port zeigt (F11)
+
+[ ] T1  Build: build.bat ausführen. Erwartet: „BUILD ERFOLGREICH!“ und Ordner fertig mit RoutedMidi.vst3 und RoutedMidi.exe
+[ ] T2  Standalone starten (RoutedMidi.exe). Erwartet: Fenster mit „1A“ und Host-Zeile
+[ ] T3  VST3 in Reaper laden (Spur, FX hinzufügen). Erwartet: Plugin erscheint, keine Fehlermeldung
+[ ] T4  Host-Zeile: BPM und Play/Stop folgen Reaper. Erwartet: Bei Play zeigt „Play“, BPM stimmt mit Reaper überein
+[ ] T5  Preset senden, Bank 1, PC 0. Erwartet: Gerät zeigt Preset 1A, Anzeige „1A“
+[ ] T6  Bank 2 (Umschalter an), PC 0. Erwartet: Gerät zeigt Preset 33A
+[ ] T7  PC 127 in Bank 2. Erwartet: Gerät zeigt Preset 64D
+[ ] T8  Kanal ändern (z. B. 2). Erwartet: Gerät reagiert nur, wenn MIDI-Eingangskanal am Gerät passt (Standard Kanal 1, Handbuch S. 52)
+[ ] T9  Projekt speichern, neu öffnen. Erwartet: Kanal, Bank und PC sind wieder gesetzt
+[ ] T10 Reaper-Projekt mit Play läuft: keine Aussetzer im Audio, keine Fehler im Reaper-Konsolenfenster
+
+Bei Fehler notieren:
+- Schritt (T-Nummer), Erwartung, tatsächliches Ergebnis
+- Reaper-Version, Windows-Version
+- Ob Standalone dasselbe Verhalten zeigt
+- Fehlermeldung aus build_log.txt, falls der Build scheitert
+
+Hinweis: Dieser Test prüft nur Phase 1 (Preset, Bank, Kanal, Sync). Parameter und SysEx sind nicht Teil davon (F9, F10).

@@ -1,0 +1,181 @@
+RoutedMidi v0.2.11.2 · Build 98 · 29.11.2026 11:48 · Phase 1 (Pre-Alpha)
+RoadMap · Stand: 29.11.2026 (v0.2.11.2) · kurz und knapp
+Zeiten = Schweizer Zeit · Aufwand = Richtwert · Umsetzung erst nach Freigabe durch Housi
+
+Aufbau wie Housi-Shuttered (VST3 und Standalone, Windows, Reaper, GitHub).
+Versionsregel (21.11.2026): vier Zahlen X.Y.Z.R. Jede Aenderung: R +1 (automatisch). Auf "update": Z +1 und R = 0, dann baut und laedt Housi hoch.
+Entschieden: Die DAW übernimmt die Gerätekommunikation. Standalone kommt nach dem MVP.
+
+
+FAHRPLAN
+--------
+[x] Phase 0  Machbarkeit und Projektgerüst (aktuell, 1–2 Tage)
+[ ] Phase 1  Core und VST3-Grundgerüst, MIDI-Ausgabe, Test in Reaper (1–2 Wochen)
+             → PAUSE seit 28.11.2026, bis Housi die Kabel hat (danach zuerst Reaper-Test mit dem DNAfx). Stand Build 98 (Oberflaeche mit Displays, Presets, Tuner, Preset-Namen aus dem DNAfx-Ordner, LED-Lauftext). Installer und Update-Button vorhanden. Reaper-Test (21.11.2026): MIDI-Eingaben kommen in Reaper an (Spur scharf, Play) und die MIDI-Aufnahme klappt. Offen: Test mit dem echten DNAfx (Kabel fehlen). CI-Workflow angelegt, wartet auf GitHub-Abrechnung
+             → MIDI-Weg, Reihenfolge (21.11.2026): 1. Das Plugin muss in der DAW (Reaper) funktionieren. 2. Dann DAW an Plugin (MIDI von der Spur ins Plugin). 3. Von der DAW zum DNAfx laeuft der Weg einfach ueber Reaper und das Interface, dafuer braucht RoutedMidi keine Funktion. Kabel (DNAfx, StudioLive) dienen spaeter nur zur Ueberpruefung. Pruefablauf: Reaper-Test.md
+[ ] Phase 2  Piano Roll Grundfunktion (2–4 Wochen)
+[ ] Phase 3  Geräteprofil DNAfx Git Pro: Presets und CCs (1–2 Wochen)
+[ ] Phase 4  Controller-Ansicht, Plugin-Zustand, Changelog-Ansicht (1–2 Wochen)  → MVP
+[ ] Phase 5  Parameter und Gerätefeedback, nach Klärung F9/F10 (2–3 Wochen)
+[ ] Phase 6  Standalone-App, Aufbau wie Shuttered (2–3 Wochen)
+[ ] Phase 7  Visual FX Chain, Presets, Feinschliff, Release (2–4 Wochen)
+
+Zwingend nacheinander: 0 → 1 → 2 → 3 → 4.
+Parallel möglich: Phase 5 zusammen mit Phase 4, sobald F9/F10 geklärt sind.
+MVP: ca. 2–3 Monate in Teilzeit (Richtwert).
+
+
+EIGENE EINTRÄGE
+---------------
+WICHTIG
+[ ] Zeitgesteuerte Programmwechsel: Plugin sendet MIDI abhängig von Takt oder Zeit (z. B. ab Takt 33 von Distortion auf Clean), Ablauf im Reaper-Timeline
+[ ] Editor-Fenster fuer automatisches Setzen und automatische Abgabe von MIDI-Noten: zusaetzliches Fenster in Editor-Form, wahlweise mit zwei Darstellungen: (A) Eingabefelder Takt und Beat, (B) Zeit; je Eintrag zusaetzlich Bank und Note. Gehoert zu den zeitgesteuerten Programmwechseln (siehe oben)
+[ ]
+[ ]
+[ ]
+[ ]
+[ ]
+[ ]
+[ ]
+[ ]
+
+MITTEL
+[~] Icon erstellen (Plugin/Standalone-App, Installer, Magenta-Akzent, Carbon-Stil): erstellt in v0.2.10.15 (Logos\RoutedMidi-Icon.svg, RoutedMidi-Icon-1024.png, RoutedMidi.ico). Offen: in Plugin, Standalone-App und Installer einbauen
+[ ]
+[ ]
+[ ]
+[ ]
+[ ]
+[ ]
+[ ]
+[ ]
+[ ]
+
+OPTIONAL
+[ ] Integrierung loopMIDI (virtueller MIDI-Port): Das Original als Basis ist vorhanden. Vor einer Einbindung Lizenz und Weitergabe klaeren
+[ ] Geraet Neural DSP Quad Cortex: Presets (Preset-Plaetze, Szenen) fuer das Quad Cortex erstellen, als zweites Geraet neben H&B DNAfx GiT Pro (Auswahl ueber das Display GERAET in der Kopfzeile). Grundlage: Handbuch v3.0.0, https://downloads.neuraldsp.com/file/quad-cortex/Quad%20Cortex%20User%20Manual%20v3.0.0.pdf . Zuerst das MIDI-Kapitel auswerten (Program Change, Bank, CC, Szenen), danach Phase 0 mit Machbarkeit und Freigabe durch Housi
+[ ]
+[ ]
+[ ]
+[ ]
+[ ]
+[ ]
+[ ]
+[ ]
+
+ZUKUNFT
+[ ] Lizenz Titel-Schrift "Over There" (Imagex 2013, laut Datei "Free for personal use ONLY"): vor der oeffentlichen Verteilung klaeren (Autor fragen oder Grafik ersetzen). Titel im Plugin sind nur Umrisse, die Schriftdatei liegt nicht im Projekt (Logos\Lizenz-Hinweis.txt)
+[~] Tuner-Knopf (v0.2.10.2): sendet bei jedem Klick CC 27 = 127, keine Null-Funktion. Am Geraet ohne Kabel geprueft: Tuner mit gehaltener Taste D, Ende mit A, B, C oder D. Offen: Test in Reaper mit der MIDI-Spur RM, ob das Geraet auf CC 27 = 127 reagiert
+[~] Preset-Namen des DNAfx aus dem Ordner lesen (beschlossen 22.11.2026, Grundfunktion eingebaut in v0.2.9.1: Kanal-Display und EFFEKT zeigen den DNAfx-Namen, solange kein eigener Name vergeben ist; Ordner steht in der Einstellungsdatei unter dnaPresetDir, noch ohne Einstellungsfenster, alle 10 s neu gelesen): Das Plugin liest die .hb-Dateien aus C:\Program Files (x86)\Thomann GmbH\DNAfx GiT Pro\file (nur lesen, nie schreiben). Dateiname = Bank + Buchstabe + Name, z. B. 64D CALI NO RV.hb, 01 bis 64 mit je A bis D (256 Plaetze). Der Name steht auch in der Datei (JSON, Feld Preset102); der Dateikopf preset_name ist ueberall abc und taugt nicht. Zu klaeren: Ordner einstellbar machen (Standort kann abweichen), Anzeige im Kanal-Display neben Bank und LED, Verhalten wenn der Ordner fehlt oder gesperrt ist
+[ ] Abklaerung: Koennen Preset-Aenderungen (Name, Reihenfolge, Zuordnung) aus RoutedMidi fuer den Import in der DNAfx-Software stattfinden? Das heisst: Kann man .hb-Dateien ausserhalb der Software ablegen oder aendern und in der DNAfx-Software importieren (Ordner file, Funktion COMPUTER), oder ueberschreibt die Software den Ordner beim Start (alle Dateien trugen am 22.11.2026 16:02 denselben neuen Zeitstempel)? Erst klaeren, dann entscheiden, ob RoutedMidi je schreibt
+[ ] Design an das DNAfx-Display anpassen: bei der Implementierung das Plugin-Design an das Display des DNAfx angleichen, SysEx entfaellt (DNAfx hat kein SysEx, geklaert 22.11.2026)
+[x] Umlaute in allen Texten: erledigt in v0.2.8.0 (alle Anzeigetexte der App mit echten Umlauten ueber de(), Schweizer Schreibweise ohne ss-Zeichen). Offen: Text des Installers (installer\RoutedMidi.iss) noch mit ae/oe/ue, braucht UTF-8-Datei fuer Inno Setup
+[ ] Startanimation (optional): kurze Animation beim Oeffnen des Plugins, z. B. Displays leuchten nacheinander auf oder Logo-Einblendung. Der freie Platz oben im Hauptfenster (40) ist fuer Logos vorgesehen
+[ ] DNAfx MIDI-Einstellungen (Stand Foto 21.11.2026, Firmware V1.1.0): Menue MIDI SETTING mit den Seiten MIDI IN und MIDI OUT, jeweils MIDI CHANNEL CH.1, OMNI MODE OFF, SYNC CLOCK OFF. Folge: Plugin sendet an das Geraet auf Kanal 1 (Omni OFF, andere Kanaele werden ignoriert), Kanal einstellbar machen. Das Geraet sendet auf Kanal 1 zurueck, die MIDI-OUT-Anzeige im Plugin soll das erwarten. Quelle DIN/USB ist nicht im Menue zu sehen, noch zu klaeren
+[ ] DNAfx Sync Clock OFF: Das Geraet ignoriert MIDI-Clock. Zeitgesteuerte Wechsel muessen vom Plugin kommen. Tempo am Geraet nur per Tap Tempo oder CC, spaeter pruefen
+[ ] Reaper-Test mit dem DNAfx: einmal Note, einmal CC0 + Program Change auf Kanal 1 senden und beobachten, worauf das Geraet reagiert (offen: Noten oder CC0 + PC fuer die LED-Tasten). Danach Ergebnis in Reaper-Test.md und MidiModel festhalten
+[ ] Theme "Carbon": Modul in Shuttered fertigstellen und ablegen, danach in RoutedMidi einbinden (Spezifikation: Carbon-Theme.md). Theme-Auswahl (Geraet, dann CARBON DNA) steht seit Build 51
+[ ] Theme-Light-Modus (später)
+[ ] Weitere Geraete und weitere Themes je Geraet (je ein Knopf in der Auswahl), Farben der sieben Displays je Theme
+[ ] LED-Feld: Farben und Bedeutung festlegen (grün aktiv, rot inaktiv, blau nicht belegt), Belegungsliste
+[ ] Display: Umschaltung auf Geräteeffekt oder handbeschrifteten Kanal
+[ ] GitHub-Actions-Workflow: läuft erst wieder nach Klärung der Abrechnung
+[ ]
+[ ]
+[ ]
+[ ]
+
+
+OFFEN (zu klären, später)
+-------------------------
+[ ] F1   Gerätedaten DNAfx Git Pro: Handbuch Seiten 51–62 da. SysEx entfaellt (DNAfx hat keins, 22.11.2026). Offen: Parameter (F10)
+[ ] F2   Framework und Lizenz bestätigen (C++ / JUCE, Lizenz prüfen) (C)
+[ ] F3   MVP-Umfang bestätigen (Machbarkeitsanalyse, Abschnitt 9)
+[ ] F5   Zielsysteme: nur Windows oder später macOS?
+[ ] F6   Ordnername Housi-RoutedMidi, Produktname RoutedMidi bestätigen (C)
+[ ] F7   Visual FX Chain: nur Anzeige oder später Steuerung?
+[ ] F8   Verteilung über GitHub, Spendenlink (später)
+[x] F9   SysEx des DNAfx Git Pro: Das Geraet hat kein SysEx (geklaert 22.11.2026), Punkt gestrichen
+[ ] F10  Parameter des DNAfx Git Pro: Steuerung und Werte (in Klärung)
+[ ] F11  Gerät als Audio-Interface (USB?) bestätigen (C)
+[ ] F13  Aussehen und Akzentfarbe für RoutedMidi festlegen (später, C)
+[x] F14  Alte Dateien im Ordner RoutedMidi löschen: Nötige Änderungen.txt und Zukünftige Features.txt (Claude hat keine Löschrechte, Housi löscht manuell, Stand 17.11.2026 13:52). Erledigt: beide Dateien sind weg (Ordnerpruefung 29.11.2026)
+[x] F15  Git vor dem ersten Hochladen bereinigen (C, Ordnerpruefung 29.11.2026). Erledigt 29.11.2026 mit Variante A (Entscheid Housi): neuer erster Commit nur mit den Projektdateien, alter Commit entfernt. Vorher: Der erste Commit (28.11.2026 14:16) enthaelt 680 Dateien, die nicht ins Repo gehoeren: build\ (ca. 1 GB, darin RoutedMidi_SharedCode.lib mit 231 MB, GitHub lehnt Dateien ueber 100 MB ab), .rpp\ (918 MB, Reaper-Projekte und Audio von Housi, privat, Samples mit fremden Lizenzen), fertig\ und installer\Output\. Die .gitignore steht seit v0.2.11.1. Entscheid Housi: (A) neuer erster Commit, nur mit den 52 Projektdateien (sauber, .git wird klein) oder (B) Dateien mit git rm --cached aus dem Index nehmen und neu committen (alte Dateien bleiben im ersten Commit, der Upload scheitert weiter an der 231-MB-Datei). Empfehlung (C): A, solange noch nichts hochgeladen ist
+[x] F16  GitHub-Workflow lag in .github\workflow\, GitHub liest nur .github\workflows\ (mit s). Erledigt 29.11.2026: Ordner umbenannt (Freigabe Housi). Der Workflow laeuft trotzdem erst nach Klaerung der Abrechnung
+[~] F17  Von Hand loeschen (Claude loescht nicht, C, Ordnerpruefung 29.11.2026). Stand 29.11.2026 11:48: von Housi entfernt sind die Logo-Entwuerfe, Shuttered-Titel.svg, Cinzel (..\Fonts), Backups\ und installer\Output\
+         - Noch da: Zwischenordner Releases\ (Release-Notes 0.1.0, Inhalt steht im Changelog)
+         - fertig\Plugin Test.rpp fehlt seit 28.11.2026. Vor dem Entfernen des alten Commits gesichert als fertig\Backups\Plugin Test-aus-Git-2026-11-28.rpp-bak (zum Wiederherstellen in Plugin Test.rpp umbenennen; nicht noetig, falls das Projekt absichtlich nach .rpp\ROUTED MIDI DNA TEST.rpp verschoben wurde)
+
+
+ZUKUNFT
+-------
+FAHRPLAN
+- Phase 0 bis 4 (MVP), danach Phase 5 bis 7 wie oben
+
+GERÄTE
+- Weitere Effektgeräte über zusätzliche Geräteprofile
+- Dynamische Visual FX Chain (nur mit Gerätefeedback, F7)
+
+LIVE
+- Erweiterte Live-Steuerung
+- Setlist-Modus
+
+PRESETS
+- Erweiterte Preset-Bibliothek
+
+VERGLEICH
+- MIDI-Snapshot und A/B-Vergleich
+
+VISUALISIERUNG
+- Erweiterte Visualisierung und Automation
+
+PLATTFORM
+- Weitere Plugin-Formate (CLAP)
+- Weitere DAWs
+- macOS-Unterstützung (AU), falls gewünscht (F5)
+
+WEBAPPS (optional)
+- Alle WebApps von Housi auf einer Plattform verfügbar, mit einem Login für alles
+- Dort wahlweise: Stagemate, Creator, Downloadfunktion, Plugins
+- Weitere, noch unbestimmte Projekte
+
+TIPPS-SEITE (Vorlage, projektübergreifend)
+- Tipps-Seite nach Vorbild StageMate (Screenshot 18.11.2026): Bereiche Tutorial, Support, Tipps-Liste mit Aufklappen/Zuklappen
+- Fusszeile wie StageMate: Nutzungsbedingungen, Datenschutzerklärung, Changelog
+- Gilt für Shuttered, WobbleBass, SetlistCreator, RoutedMidi
+- Vorlage StageMate, in neuen Projekten immer wiederverwenden
+- Inhalt (Tipps, Tutorial) wird während des Baus im jeweiligen Projekt definiert
+
+ZU PRÜFEN (Hinweise aus den Builds, bis 28.11.2026 Abschnitt SPÄTER unter ERLEDIGT) (C)
+- Presets (Build 54): Ein Preset ist ein benannter Platz (Bank + LED), Standardname "unbenannt". Aufgebaut: Namen bearbeiten (Stift), Presets-Fenster mit Neu, Duplizieren, Loeschen, Wahl durch Klick. Zu klaeren: soll die Wahl im Fenster spaeter auch die Note/den Programmwechsel senden? Sollen Presets weitere Inhalte tragen (Kanal, Notenfolgen fuer den Editor mit Takt/Zeit)? Echte Preset-Namen kommen aus den .hb-Dateien im DNAfx-Ordner (siehe ZUKUNFT), nicht per SysEx
+- Gehaltene Note (Build 54): Note On beim Druecken, Note Off beim Loslassen. In Reaper pruefen (Note dauert so lange wie die Maustaste gedrueckt ist). Eingabe in das Namensfeld: pruefen, ob Reaper Tasten im Plugin-Fenster durchlaesst
+- Support (Build 52): Knopf und Fenster "Support & Social Media" stehen. Offen laut Regelwerk: Rechtstexte-Fenster (zwei Reiter Nutzungsbedingungen und Datenschutz, "Fassung vom ...", Texte sind Vorlagen und brauchen deinen Inhalt fuer RoutedMidi), Klick neben das Fenster schliesst es (Kreuz und Esc gehen schon). Beide Knoepfe im Support-Fenster sind bis dahin gesperrt
+- Geraet und Theme (Build 51): Aufbau Geraet > Theme steht (Einstellungen > Geraet und Theme, Anzeige oben links im Hauptfenster). Vorerst nur H&B DNAfx GiT Pro mit CARBON DNA. Weitere Geraete und je Geraet eigene Themes spaeter. Die Wahl wirkt noch nicht auf Farben oder Funktionen (nur eine Auswahl vorhanden)
+- Oberflaeche (Build 50): alle Knoepfe als Display (Datei DisplayStyle.h), Theme-Auswahl in den Einstellungen, MIDI IN/OUT mit je drei Displays, weisse Gummi-LEDs nach dem StudioLive-Foto. Mit Reaper pruefen: Lesbarkeit der Race-Pod-Schrift in den Fenstern (Fliesstext), Gummi-Optik der LEDs, Platz der Displays bei kleiner Fensterbreite
+- Tipps (Build 50): aktualisiert. Weiter offen wie bisher (Support-Fenster, Changelog im Programm, Abzeichen, Klick daneben schliesst)
+- Schrift: Display-Schrift ist seit v0.2.8.0 Russo One (SIL Open Font License, Lizenztext Fonts\RussoOne-OFL.txt, enthaelt Umlaute), Vorgaenger waren Race Pod und Cinzel. Nicht mehr noetig und von Hand loeschbar: Fonts\RacePod*, Fonts\Cinzel*
+- Schrift (Build 46): Inter wird jetzt ausdruecklich als eingebettete Datei geladen (Funktion interFont). Mit Reaper gegen StageMate vergleichen. Falls es noch abweicht: Gewicht (Bold/SemiBold), Laufweite und Grossbuchstaben der Displays pruefen
+- Themes (Build 45): Das Theme-Menue steht, es enthaelt nur "Carbon" (Kohlefaser-Knopf). Weitere Themes kommen spaeter, dann je ein Knopf im Menue. Die Auswahl wird gespeichert, wirkt aber noch nicht auf die Farben (nur ein Theme vorhanden). Die sieben Display-Farben (Indigo, Blau, Violett, Neonpink, Wein, Petrol, Magenta) sind fest eingebaut und sollen spaeter pro Theme festgelegt werden
+- Oberflaeche (Build 45): Glanzband einheitlich im gleichen Winkel (Steigung 0,7), Kohlefasergewebe doppelt so grob. Winkel, Tempo, Breite und Gewebegroesse mit Reaper pruefen und abstimmen (Konstanten glossSlope, glossBandW, Kachelgroesse)
+- Oberflaeche (Build 43): Schrift der Displays ist Inter fett (Razor Ephinea war ein Irrtum, entfernt). Glanz-Animation und Kohlefasergewebe sind nach dem Bild von Shuttered nachgebaut, nicht aus dem Shuttered-Quelltext uebernommen. Geschwindigkeit, Staerke und Gewebe mit Reaper pruefen und abstimmen
+- Tipps-Fenster (Build 42): Struktur steht (Vorlage Regelwerk). Inhalte jetzt nur fuer vorhandene Funktionen, damit nichts Falsches steht. Mit jeder neuen Funktion ergaenzen. Support-Fenster steht seit Build 52 (Instagram/TikTok). Noch offen: Rechtstexte-Fenster (Nutzungsbedingungen, Datenschutz mit zwei Reitern und Fassungsdatum), Changelog im Programm, Abzeichen "Pre-Alpha", Klick neben das Fenster schliesst das Tipps-Fenster (Esc und Kreuz gehen schon)
+- Fenster: Standardbreite 1180, danach frei. Pruefen, ob Reaper das Fenster ganz aufzieht (Vollbild im Plugin-Bereich); Breite und Hoehe werden gespeichert
+- Karte DNAfx (Handbuch S. 53-62): Presets werden per Bank Select (CC0 = 0/1) + Program Change 0-127 geschaltet, die Karte nennt keine Note. Pruefen, ob die LED-Knoepfe stattdessen CC0 + PC senden sollen (Vorschlag, Entscheidung offen)
+- Uebersicht beider Banken (Build 38): Bank 0 links, Bank 1 rechts, LEDs sind ebenfalls Knoepfe
+- LED-Knoepfe (Build 37): Note = LED-Nummer 0-127, Kanal 1, Velocity 100, 100 ms. Mit dem DNAfx Git Pro pruefen (Note, Kanal, Laenge). Kanalwahl im Fenster entfernt. Farben und Bedeutung der LEDs (aktiv/inaktiv/nicht belegt) weiter offen
+
+
+ERLEDIGT (nach Grösse)
+----------------------
+Gross
+- [x] Architektur: DAW übernimmt Gerätekommunikation, Standalone später (F4, 17.11.2026)
+
+Mittel
+- [x] Aufbau wie Housi-Shuttered übernommen (F12, 17.11.2026)
+- [x] Handbuch DNAfx GiT Pro ausgewertet: Presets, PC, CC, MIDI-Settings (17.11.2026)
+- [x] Machbarkeitsanalyse, Funktionsliste und Roadmap erstellt (17.11.2026)
+
+Klein
+- [x] Projektgerüst angelegt, Dateien auf dem Desktop (17.11.2026)
+- [x] RoutedMidi-Hauptakzent: Magenta (19.11.2026)
+- [x] Housi-Logo klein unten rechts (v0.2.10.0): Logos\Housi-Logo-Weiss.svg ist eingebettet, die schwarze Fassung liegt als Reserve im Ordner Logos (fuer ein spaeteres helles Theme) (22.11.2026)

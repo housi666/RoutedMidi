@@ -1,0 +1,6 @@
+// RoutedMidi – wird beim Build automatisch erzeugt, nicht von Hand ändern
+#pragma once
+
+#define ROUTEDMIDI_VERSION "@PROJECT_VERSION@"
+#define ROUTEDMIDI_BUILD   "@ROUTEDMIDI_BUILD@"
+#define ROUTEDMIDI_PHASE   "@ROUTEDMIDI_PHASE@"

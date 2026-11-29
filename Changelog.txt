@@ -1,0 +1,480 @@
+RoutedMidi – Changelog
+Neueste Version zuerst. Zeiten = Schweizer Zeit
+
+** PRE-ALPHA **
+
+v0.2.11.2 · Build 98 · 29.11.2026 11:48
+- intern: Git neu aufgesetzt (F15, Variante A, Entscheid Housi): neuer erster Commit nur mit den Projektdateien (Quellcode, Dokumente, Logos, Installer-Skript, build.bat, Workflow). Der alte Commit mit build\, .rpp\, fertig\ und installer\Output\ ist entfernt, noch nichts war hochgeladen
+- intern: Workflow-Ordner .github\workflow in .github\workflows umbenannt (F16), damit GitHub ihn findet. Er laeuft erst nach Klaerung der Abrechnung
+- intern: fertig\Plugin Test.rpp vor dem Entfernen des alten Commits gesichert als fertig\Backups\Plugin Test-aus-Git-2026-11-28.rpp-bak
+- intern: RoadMap F15 und F16 erledigt, F17 nachgefuehrt (von Housi entfernt: Logo-Entwuerfe, Shuttered-Titel.svg, Cinzel, Backups\, installer\Output\). Logos\Lizenz-Hinweis.txt angepasst (Shuttered-Titel.svg nicht mehr hier)
+- intern: Version und Build in den Dateikoepfen und in CMakeLists.txt nachgefuehrt. Programmcode unveraendert
+
+v0.2.11.1 · Build 97 · 29.11.2026 11:45
+- intern: neue Datei .gitignore: build\, build_log.txt, fertig\, installer\Output\, .rpp\, Backups\, Reaper- und Audiodateien sowie Visual-Studio-Dateien kommen nicht mehr ins Repo. Gilt nur fuer neue Dateien, die bereits getrackten 680 Dateien bleiben bis zum Entscheid F15 im Commit
+- intern: Ordnerpruefung 29.11.2026 in der RoadMap: F14 erledigt, neu F15 (Git vor dem ersten Hochladen bereinigen), F16 (Workflow-Ordner workflow statt workflows), F17 (Liste zum Loeschen von Hand, fehlende Datei fertig\Plugin Test.rpp)
+- intern: Version und Build in den Dateikoepfen und in CMakeLists.txt nachgefuehrt. Programmcode unveraendert
+
+v0.2.11.0 · Build 96 · 28.11.2026 15:07
+- intern: Update-Version: Zaehlung auf 0.2.11.0 erhoeht (Befehl "update"). Enthalten seit v0.2.10.0: Geraete- und Theme-Auswahl als eigene Fenster, Tuner-Knopf (CC 27 = 127) mit Anzeige in MIDI OUT, Housi-Knopf mit LED-Lauftext und Standby, bunter Titel RoutedMidi, Icon-Dateien, Fonts-Ordner gemeinsam fuer alle Plugins, Changelog und RoadMap nach Regelwerk bereinigt
+- intern: Projekt pausiert ab 28.11.2026, bis die Kabel da sind. Danach zuerst der Reaper-Test mit dem DNAfx (Noten oder CC0 + PC, Tuner CC 27)
+
+v0.2.10.18 · Build 95 · 28.11.2026 15:02
+- intern: Changelog nach Regelwerk bereinigt: alle Stichpunkte tragen einen der Typen neu, besser, fix oder intern (geaendert/entfernt -> besser, behoben -> fix, Hinweis, offen, Update-Version und Aehnliches -> intern). Text der Eintraege unveraendert
+- intern: doppelter Eintrag "v0.1.4.0 · Build 40 · 14:30" als v0.1.3.4 · Build 39 eingeordnet (laut Eintrag v0.1.4.0), Uhrzeit unbekannt
+- intern: sechs Eintraege, deren Uhrzeit vor dem vorherigen Build liegt (Builds 7, 11, 28, 44, 58, 74), mit Hinweis versehen. Zeiten nicht geaendert, die richtigen Zeiten sind unbekannt
+- intern: RoadMap nach Regelwerk geordnet: Abschnitt SPAETER unter ERLEDIGT heisst jetzt ZU PRUEFEN und steht am Ende von ZUKUNFT; offene Einzelpunkte (Theme, Light-Modus, weitere Geraete, LED-Feld, Display, GitHub Actions) unter EIGENE EINTRAEGE > ZUKUNFT; Magenta-Akzent und Housi-Logo unter ERLEDIGT > Klein
+- intern: Version und Build in allen Dateikoepfen und in CMakeLists.txt nachgefuehrt. Programmcode unveraendert
+
+v0.2.10.17 · Build 94 · 28.11.2026 14:30
+- intern: RoadMap nachgefuehrt: Stand-Zeile auf 28.11.2026 (v0.2.10.17), Phase 1 "In Arbeit" auf den aktuellen Stand statt Build 23, Icon auf [~] (erstellt in v0.2.10.15, Einbau in Plugin und Installer offen)
+- intern: Version und Build in allen Dateikoepfen und in CMakeLists.txt nachgefuehrt. Programmcode unveraendert
+
+v0.2.10.16 · Build 93 · 28.11.2026 11:05
+- besser: Sperrknopf 8 nach rechts verschoben (x 24 -> 32, Groesse unveraendert 79 x 58)
+
+v0.2.10.15 · Build 92 · 27.11.2026 23:45
+- besser: Schriftzug RoutedMidi oben links ist bunt: Farbverlauf von links nach rechts in den Farben der Knoepfe (Magenta, Violett, Blau, Petrol, Gruen), Glas, Glanz und Lichtband bleiben
+- neu: Logos\RoutedMidi-Icon.svg, RoutedMidi-Icon-1024.png und RoutedMidi.ico (Icon RM, Magenta auf Carbon). Noch nicht in Plugin und Installer eingebaut
+
+v0.2.10.14 · Build 91 · 23.11.2026 00:20
+- besser: Pfade nach dem Verschieben angepasst: der Ordner Fonts liegt jetzt gemeinsam fuer alle Plugins in "Claude Plugins\Fonts" (eine Ebene ueber RoutedMidi). CMakeLists.txt liest die Schriften aus ..\Fonts (Inter-Regular, Inter-Bold, RussoOne-Regular), die Logos bleiben in RoutedMidi\Logos. Kommentare in CarbonLookAndFeel.h angepasst
+- intern: Hinweis: Wird RoutedMidi allein von GitHub geklont, fehlt der Ordner ..\Fonts. Dann Fonts mitliefern oder in den Projektordner zurueckkopieren (siehe README)
+
+v0.2.10.13 · Build 90 · 22.11.2026 23:45
+- besser: Housi-Knopf steht 12 unter dem Display ZUSTAND (Abstand wie zwischen den anderen Bloecken, vorher 1), Hoehe 54 statt 62
+- besser: Farbwelle und Lauftext leuchten intensiver: zwei Leuchthoefe, aufgehellte Farbe, heller Kern; die Welle bleibt mindestens bei 40 % Helligkeit
+
+v0.2.10.12 · Build 89 · 22.11.2026 23:00
+- fix: Build-Fehler C2398 in PluginEditor.cpp (Housi-Knopf: float baseH in einer Rechteck-Klammer, jetzt als int)
+
+v0.2.10.11 · Build 88 · 22.11.2026 22:55
+- neu: LED-Lauftext auf der Uebersicht (32 x 8 Raster, Schrift 5 x 7, magenta, Datei Source\LedTicker.h). Der Housi-Knopf startet ihn einmal: ROUTEDMIDI BY BLUEMLIFIGGER HOUSI
+- neu: Vor jedem neuen oder anderen Text laufen 3 Sekunden lang Farbwellen ueber alle LEDs (Palette der Displays). Waehrend Farbwelle und Text sind ausgeschaltete LEDs dunkel
+- neu: Standby nach 3 Minuten ohne Klick: Farbwelle, Lauftext DEVICE [ ROUTED MIDI ] SWITCHES TO STANDBY, Farbwelle, danach wiederholt ROUTEDMIDI BY BLUEMLIFIGGER HOUSI, bis irgendwo im Plugin geklickt wird. Tippfehler im Wunschtext korrigiert (DIVICE zu DEVICE, STANDY zu STANDBY)
+- besser: Sperr-Knopf 79 breit (34 + 45), 58 hoch, aus der Mitte verbreitert; Sperrsymbol x 1,25 (Symbolgroesse 19,14 auf 23,9), aus der Mitte
+- neu: Tipp zum Housi-Knopf und Standby
+
+v0.2.10.10 · Build 87 · 22.11.2026 22:45
+- neu: Housi-Logo unten rechts ist jetzt ein Knopf im Display-Stil (Farbe Wein, 84 x 62) mit der Druck-Rueckmeldung. Eine Aktion beim Klick ist noch nicht festgelegt. Der Update-Knopf steht links daneben
+
+v0.2.10.9 · Build 86 · 22.11.2026 22:30
+- besser: Kopfzeile neu geordnet (von links nach rechts): Titel RoutedMidi, Geraet, Theme, Presets, Tuner, Support, Tipps, Zahnrad. Geraet und Theme stehen als Doppeldisplay direkt links neben Presets
+- besser: Titel RoutedMidi doppelt so gross (380 x 52 statt 190 x 26), im Verhaeltnis; bei schmalem Fenster schrumpft er, mindestens 100 breit
+- besser: Klick-Rueckmeldung (Akzent-Rand, Text 1 px nach unten, Text in Akzentfarbe) jetzt auch bei Symbol-Knoepfen (Sperre, Stift, Zahnrad, Tipps) und bei den Displays Geraet und Theme (Text). Die 128 Gummitasten der Uebersicht behalten ihre eigene Rueckmeldung (gruen leuchtend)
+
+v0.2.10.8 · Build 85 · 22.11.2026 21:20
+- besser: Sperr-Knopf 34 breit x 58 hoch (vorher 70 hoch), mittig im Kanal-Display mit je 6 Abstand oben und unten. Sperrsymbol unveraendert
+
+v0.2.10.7 · Build 84 · 22.11.2026 19:55
+- fix: Sperr-Knopf ist 34 breit x 70 hoch (vorher faelschlich 70 x 34), aus der Mitte des frueheren Knopfes vergroessert. Das Sperrsymbol behaelt seine Groesse (feste Symbolgroesse 19,1, damit es nicht mit der Knopfform schrumpft)
+
+v0.2.10.6 · Build 83 · 22.11.2026 19:30
+- fix: Build-Fehler C7744 in TipsWindow.h (zwei Umlaut-Escapes standen direkt vor einem Buchstaben, der als Hexziffer gelesen wurde). Alle Quelldateien auf dieses Muster geprueft
+
+v0.2.10.5 · Build 82 · 22.11.2026 19:15
+- besser: Titel RoutedMidi oben links hat jetzt die Oberflaeche der Knoepfe: dunkles, leuchtendes Glas in Magenta mit Glanzschicht und dem gemeinsamen, schraegen Lichtband (gleiche Linie wie bei den Displays), dazu ein feiner Rand. Kein Knopf, nur die Oberflaeche. Form der Schrift unveraendert
+
+v0.2.10.4 · Build 81 · 22.11.2026 19:00
+- besser: Sperr-Knopf von 50 x 34 auf 70 x 34 vergroessert, aus der Mitte heraus (Mitte bleibt bei x 63). Das Sperrsymbol bleibt unveraendert
+
+v0.2.10.3 · Build 80 · 22.11.2026 18:50
+- neu: Klick auf Tuner zeigt die MIDI-Info in den vorhandenen Displays MIDI OUT (und MIDI IN, falls CC 27 ankommt): NOTE = CC 27, SIGNALSTAERKE = 127, EFFEKT = TUNER, 1,5 s lang
+- intern: Entscheid Housi: Eine Rueckstellung des Tuners per Plugin ist nicht noetig, sie erfolgt in Reaper ueber die normale Effektwahl
+
+v0.2.10.2 · Build 79 · 22.11.2026 18:35
+- besser: Tuner-Knopf ist jetzt ein normaler Knopf und sendet bei jedem Klick CC 27 mit Wert 127 (volle Velocity). Die Null-Funktion (CC 27 = 0) ist gestrichen
+- intern: Test am Geraet (ohne Kabel): Tuner wird am Geraet mit gehaltener Taste D aufgerufen, unabhaengig vom Preset. Beendet wird er mit A, B, C oder D, danach ist der vorher eingestellte Effekt wieder aktiv. Tipps-Text angepasst
+
+v0.2.10.1 · Build 78 · 22.11.2026 18:20
+- neu: Klick auf das Display GERAET oben links oeffnet ein Auswahlfenster mit allen Geraeten (neue Datei Source\ChoiceWindow.h)
+- besser: Klick auf das Display THEME zeigt nur die Themes des gewaehlten Geraets; die Geraete erscheinen dort nicht mehr. Ohne Themes steht "Keine Themes vorhanden" (klickbar, ohne Reaktion). Beide Fenster haben den Knopf Zurueck und die Klick-Rueckmeldung
+- besser: Geraet und Theme sind aus den Einstellungen entfernt (dort bleibt Update)
+- besser: Tipps-Texte entsprechend angepasst
+- intern: Regelwerk: Eintrag Zoom-Funktionen auf die Zoom-Funktion von Build 77 gestellt (Mausrad, Fensterecke, gespeicherte Groesse)
+
+v0.2.10.0 · Build 77 · 22.11.2026 17:45
+- neu: Housi-Logo klein unten rechts in der Ecke (Logos\Housi-Logo-Weiss.svg, in das Plugin eingebettet, leicht durchscheinend). Die schwarze Fassung Logos\Housi-Logo-Schwarz.svg liegt als Reserve im Ordner
+- neu: Logos\Shuttered-Titel.svg (Titel SHUTTERED in Cyan, Schrift Over There) im Projektordner abgelegt, fuer das Projekt Shuttered. Wird in RoutedMidi nicht verwendet
+- intern: Update-Version: Zaehlung auf 0.2.10.0 erhoeht (Befehl "update")
+
+v0.2.9.4 · Build 76 · 22.11.2026 17:30
+- neu: Titel RoutedMidi oben links in der Ecke als Grafik (Schrift Over There, Magenta, nur Umrisse), neue Datei Logos\RoutedMidi-Titel.svg, in das Plugin eingebettet. Der uebrige Text bleibt in Russo One
+- neu: Logos\Lizenz-Hinweis.txt: Die Schrift Over There (Imagex 2013) ist laut Datei nur fuer den privaten Gebrauch frei. Vor der oeffentlichen Verteilung klaeren (siehe RoadMap)
+
+v0.2.9.3 · Build 75 · 22.11.2026 17:05
+- besser: Preset-Namen aus der DNAfx-Datei werden genau so uebernommen, auch "Empty" (vorher "unbenannt", vorher Grossbuchstaben). Neue Eintraege im Presets-Fenster bekommen ebenfalls den Namen aus der Datei
+- besser: Sperr-Knopf (Schloss) sitzt jetzt links im Kanal-Display, spiegelbildlich zum Stift (50 x 34), das Symbol ist kleiner und mittig. Er verdeckt die Zahlen 47 und 48 der Uebersicht nicht mehr
+- besser: Presets und Tuner stehen in der Kopfzeile links neben Support (Hoehe 44 wie Gerät, Support, Tipps, Einstellungen). Der Bereich Gerät und Theme wird dafuer bei schmalem Fenster kuerzer; kleinste Fensterbreite im Entwurf 780 statt 560
+- neu: Klick auf das Display THEME oeffnet die Einstellungen direkt mit der Theme-Auswahl (Zurueck-Knopf in Farbe vorhanden). Hat ein Geraet keine Themes, erscheint ein Knopf "Keine Themes vorhanden" (klickbar, ohne Reaktion)
+- neu: Klick-Rueckmeldung (Akzent-Rand, Text 1 px nach unten) jetzt auch bei der Theme-Auswahl (CARBON DNA), dem Display THEME und den Kategorien der Tipps-Liste, wie bei allen Display-Knoepfen
+- intern: offen: Housi-Logo (SVG) unten rechts: Datei liegt auf dem anderen Rechner und ist von diesem Chat aus nicht erreichbar (siehe RoadMap)
+
+v0.2.9.2 · Build 74 · 22.11.2026 16:35
+- intern: Uhrzeit liegt vor Build 73 (16:40). Richtige Zeit unbekannt, nicht geaendert (Pruefung 28.11.2026)
+- neu: Knopf "Tuner" (gruen, glaenzender Display-Knopf nach Regelwerk) rechts neben "Presets". Umschalter: Ein sendet CC 27 mit Wert 127, Aus sendet CC 27 mit Wert 0, auf dem gespeicherten Kanal (Standard 1). Aus kommt aus dem Handbuch (CC 27 = Tuner), am Geraet noch zu pruefen
+- neu: Tipp "Tuner" in der Tipps-Liste. Neue Farbe colTuner (#22b04a). Neue Funktion tunerMessage in MidiModel.h
+- besser: Das Update-Label rutscht nach rechts, damit der neue Knopf Platz hat
+
+v0.2.9.1 · Build 73 · 22.11.2026 16:40
+- neu: Preset-Namen des DNAfx werden aus dem Ordner der DNAfx-Software gelesen (C:\Program Files (x86)\Thomann GmbH\DNAfx GiT Pro\file, nur lesen, nie schreiben). Neue Datei Source\DnaPresetNames.h. Der Name steht im Dateinamen (z. B. 64D CALI NO RV.hb), Plaetze mit Namen Empty bleiben leer
+- besser: Das Kanal-Display (grosser Name) und das Display EFFEKT zeigen den DNAfx-Namen, wenn im Plugin kein eigener Name vergeben ist. Ein eigener Name aus dem Plugin geht vor. Nur beim Geraet H&B DNAfx GiT Pro
+- neu: Der Ordner wird alle 10 Sekunden neu gelesen (die DNAfx-Software kann ihn aendern). Fehlt der Ordner, bleibt es bei "unbenannt"
+- intern: offen: Ordner in den Einstellungen waehlbar machen (bis dahin Eintrag dnaPresetDir in RoutedMidi.settings), lange Namen im Display EFFEKT werden gekuerzt
+
+v0.2.9.0 · Build 72 · 22.11.2026 16:12
+- intern: RoadMap: SysEx gestrichen (der DNAfx hat kein SysEx, F9 erledigt, F1 und Design-Punkt angepasst)
+- intern: neu in RoadMap: Preset-Namen aus dem Ordner des DNAfx lesen (.hb-Dateien, nur lesen)
+- intern: neu in RoadMap: Abklaerung, ob Preset-Aenderungen fuer den Import in der DNAfx-Software moeglich sind
+- intern: Programmcode unveraendert
+- intern: Update-Version: Zaehlung auf 0.2.9.0 erhoeht (Befehl "update")
+
+v0.2.8.1 · Build 71 · 21.11.2026 23:14
+- besser: Sperr-Taste (Schloss-Symbol) deutlich groesser, Taste 64 x 46 statt 34 x 24, Symbol waechst mit; Position oben rechts in der Uebersicht
+
+v0.2.8.0 · Build 70 · 21.11.2026 22:06
+- besser: neue Display-Schrift Russo One (fett, kantig-rund, technisch, SIL Open Font License), ersetzt Cinzel. Neu: Fonts\RussoOne-Regular.ttf, Fonts\RussoOne-OFL.txt. Entfernt aus dem Projekt: Fonts\Cinzel-Bold.ttf, Fonts\Cinzel-OFL.txt (auf deinem Rechner von Hand loeschen)
+- besser: alle Texte der App haben jetzt echte Umlaute (ä ö ü Ä Ö Ü), z. B. Gerät, Löschen, Grösse, für, über. Neue Datei Source\Umlaut.h mit de() (UTF-8 als Escape, unabhaengig vom Zeichensatz der Quelldatei). Schweizer Schreibweise, kein ss-Zeichen
+- intern: offen: Texte des Installers (installer\RoutedMidi.iss) noch ohne Umlaute
+- intern: Update-Version: Zaehlung auf 0.2.8.0 erhoeht (Befehl "update")
+
+v0.2.7.0 · Build 69 · 21.11.2026 21:21
+- intern: Update-Version: Zaehlung auf 0.2.7.0 erhoeht (Befehl "update"), keine funktionalen Aenderungen
+
+v0.2.6.1 · Build 68 · 21.11.2026 20:52
+- fix: Build brach in RoutedMidiFonts ab (MSB8066), weil im Ordner Fonts die Dateien Inter-Regular.ttf, Inter-Bold.ttf und Inter-LICENSE.txt fehlten. Dateien wiederhergestellt. Fonts enthaelt jetzt: Inter-Regular.ttf, Inter-Bold.ttf, Inter-LICENSE.txt, Cinzel-Bold.ttf, Cinzel-OFL.txt
+
+v0.2.6.0 · Build 67 · 21.11.2026 20:19
+- intern: Update-Version: Zaehlung auf 0.2.6.0 erhoeht (Befehl "update"), keine funktionalen Aenderungen
+
+v0.2.5.1 · Build 66 · 21.11.2026 20:17
+- fix: Knopf Presets sass zu hoch und ueberdeckte die zweite MIDI-Zeile (Rechenfehler beim Abstand oben). Position korrigiert, Aktualisierungs-Anzeige, Herunterladen und Versionszeile mit verschoben. Der Glanz folgt automatisch, da alle Knoepfe dasselbe gemeinsame Glanzband benutzen
+- besser: Fenster Support & Social Media neu aufgebaut (440 x 360), die Knoepfe stehen untereinander in voller Breite, damit alle Texte komplett zu sehen sind
+- besser: Displays Geraet und Theme 40 nach rechts verschoben
+- besser: Anzeige sperren ist jetzt ein Schloss-Symbol (geschlossen = gesperrt, offen = frei) in einem kleinen Display-Knopf (34 x 24)
+- besser: neue Display-Schrift Cinzel Bold (antike Grossbuchstaben im Stil von God of War, SIL Open Font License, enthaelt Ä Ö Ü), ersetzt Race Pod. Neu: Fonts\Cinzel-Bold.ttf, Fonts\Cinzel-OFL.txt. Entfernt aus dem Projekt: Fonts\RacePodNarrowSlightItal.ttf und Fonts\RacePod-HINWEIS.txt (auf deinem Rechner von Hand loeschen)
+- besser: Tipps (Schloss-Symbol)
+
+v0.2.5.0 · Build 65 · 21.11.2026 19:05
+- besser: Presets werden in einer eigenen Datei gespeichert (%APPDATA%\RoutedMidi\Presets.xml, mit Versionsangabe und Sicherung Presets.bak), getrennt von den Einstellungen. Installer und Updates fassen sie nicht an, die alten Presets bleiben erhalten. Presets aus aelteren Versionen (Einstellungsdatei) werden beim ersten Start automatisch uebernommen
+- besser: Tipps aktualisiert (Presets bleiben bei Updates erhalten, ZUSTAND blinkt bei REC)
+- intern: Update-Version: Zaehlung auf 0.2.5.0 erhoeht (Befehl "update")
+
+v0.2.4.0 · Build 64 · 21.11.2026 19:02
+- intern: Update-Version: Zaehlung auf 0.2.4.0 erhoeht (Befehl "update"), keine funktionalen Aenderungen
+
+v0.2.3.1 · Build 63 · 21.11.2026 18:56
+- besser: Display ZUSTAND blinkt bei Aufnahme (REC): 0,3 s rot an, 0,7 s aus (dunkel, Text bleibt lesbar)
+- fix: Glanzanimation der Knoepfe (Presets, Support, Tipps, Einstellungen, Stift, Anzeige sperren, Herunterladen) lief nicht in einer Linie mit den Displays. Im Hauptfenster werden die Knoepfe jetzt wie die Displays in Entwurfskoordinaten gezeichnet (gleiche Groesse, Rundung und dasselbe gemeinsame Glanzband)
+- besser: Support-Knopf breiter (124), der ganze Text ist sichtbar
+- besser: oben 40 mehr Abstand zum Rand fuer spaetere Logos (Entwurfshoehe 640 -> 680, Standardhoehe des Fensters 680; der Inhalt wird dadurch bei gleicher Fenstergroesse ca. 6 % kleiner)
+- intern: RoadMap: Startanimation (optional) unter ZUKUNFT
+
+v0.2.3.0 · Build 62 · 21.11.2026 18:41
+- intern: Update-Version: Zaehlung auf 0.2.3.0 erhoeht (Befehl "update"), keine funktionalen Aenderungen
+
+v0.2.2.1 · Build 61 · 21.11.2026 18:40
+- besser: build.bat loescht im Ordner "fertig" die alten Build-Ergebnisse (RoutedMidi.vst3, RoutedMidi.exe und alle RoutedMidi-Setup-*.exe) und ersetzt sie durch die neuen. Alle anderen Dateien bleiben, vor allem die .rpp-Datei (und der Ordner Media)
+
+v0.2.2.0 · Build 60 · 21.11.2026 17:00
+- neu: Display ZUSTAND zeigt jetzt auch die Aufnahme der DAW (REC, Display leuchtet rot), sonst PLAY oder STOP
+- neu: Presets gehoeren zu einem Geraet. Das Presets-Menue zeigt nur die Presets des gewaehlten Geraets. Bestehende Presets werden dem DNAfx zugeordnet
+- besser: Kanal-Display getauscht: gross steht der Name des Presets, darunter der Platz (z. B. 7B)
+- besser: Support-, Tipps- und Zahnrad-Knopf so hoch wie die Displays Geraet und Theme (44), rechter Rand auf Linie mit den Displays darunter; Abstaende zwischen den Bloecken einheitlich 12
+- besser: Einstellungen: Knopf "Update-Einstellungen" heisst jetzt "Update"
+- besser: MIDI-Displays ohne das Wort MIDI in der Beschriftung (BANK, NOTE, SIGNALSTAERKE, KANAL, EFFEKT). Breite passt sich dem Inhalt an, nur EFFEKT behaelt seine Breite. HOST und ZUSTAND stehen rechts am Rand
+- besser: echte Umlaute in GERAET, SIGNALSTAERKE, Loeschen und Geraet und Theme ueber Hilfsfunktion de() (UTF-8 als Escape). Schrift Race Pod Narrow Slight Italic enthaelt Ä Ö Ü, daher unveraendert
+- besser: Tipps angepasst
+
+v0.2.1.1 · Build 59 · 21.11.2026 16:48
+- intern: RoadMap: Eintraege unter ZUKUNFT zu den DNAfx-MIDI-Einstellungen (Kanal 1, Omni OFF, Sync Clock OFF, Firmware V1.1.0) und zum Reaper-Test mit dem Geraet ergaenzt
+
+v0.2.1.0 · Build 58 · 21.11.2026 16:39
+- intern: Uhrzeit liegt vor den Builds 47 bis 57 (16:55 bis 21:45). Richtige Zeit unbekannt, nicht geaendert (Pruefung 28.11.2026)
+- intern: Update-Version: Zaehlung auf 0.2.1.0 erhoeht (Befehl "update"), keine funktionalen Aenderungen
+
+v0.2.0.1 · Build 57 · 21.11.2026 21:45
+- fix: build.bat leert den Ordner "fertig" nicht mehr. Vorher wurde er bei jedem Bau komplett geloescht, dabei ging auch die .rpp-Datei (Reaper-Projekt) verloren. Jetzt wird nur RoutedMidi.vst3 ersetzt und die neuen Dateien ueberschreiben die gleichnamigen. Alle anderen Dateien im Ordner bleiben erhalten
+- intern: Kopfzeile in build.bat auf die aktuelle Version gebracht (stand noch auf v0.1.4.1)
+
+v0.2.0.0 · Build 56 · 21.11.2026 21:30
+- intern: Update-Version: Zaehlung auf 0.2.0.0 erhoeht (Befehl "update auf v0.2.0.0"), keine funktionalen Aenderungen
+
+v0.1.7.2 · Build 55 · 21.11.2026 21:20
+- intern: RoadMap: Eintrag (Optional) fuer ein Geraet Neural DSP Quad Cortex mit Preset-Erstellung, mit Link zum Handbuch v3.0.0. Keine Aenderung am Programm
+
+v0.1.7.1 · Build 54 · 21.11.2026 21:00
+- besser: Kanal-Display oben: die Kanalzahl (01) ist entfernt. Es zeigt gross den Platz der zuletzt gespielten Note (z. B. 7B) und darunter den Namen des Presets, zuerst "unbenannt". Der Platz folgt der zuletzt gespielten Note (auch von der DAW) und einem Bank-/Programmwechsel
+- neu: Stift-Knopf (farbiges Display) rechts im Kanal-Display: Namen bearbeiten, danach Haken (oder Enter) speichert, Esc verwirft, ein leerer Name loescht den Eintrag. Namen werden pro Platz (Bank + LED) in der Einstellungsdatei gespeichert
+- neu: Knopf "Presets" (farbiges Display) unten links. Er oeffnet ein Fenster mit allen benannten Presets. Klick auf die Hauptflaeche eines Eintrags waehlt ihn (magenta umrandet und markiert). In jedem Eintrag liegen zwei kleine Display-Knoepfe: Duplizieren (Kopie auf den naechsten freien Platz) und Loeschen. "Neu" legt einen Eintrag fuer das aktuelle Preset an. Die Wahl sendet keine Note. Neue Datei Source\PresetsWindow.h
+- fix: bei dauerhaftem Druecken einer LED wird die Note jetzt dauerhaft gesendet. Note On beim Druecken, Note Off erst beim Loslassen (mindestens ca. 30 ms bei sehr kurzem Klick). Vorher endete die Note nach 100 ms
+- neu: "Anzeige sperren" (farbiger Display-Knopf oben rechts im LED-Display): gesperrt ist das Display abgedunkelt und die LEDs senden nichts. Wird gespeichert
+- besser: MIDI IN und MIDI OUT haben je fuenf Displays: BANK (mit Wert), NOTE (nur die aktuelle Note), SIGNALSTAERKE (Velocity-Wert), KANAL (Platz der Note, z. B. 16C) und EFFEKT (Name des Presets). Ohne Note stehen Platzhalter ("KEINE NOTE", "-")
+- besser: Tipps aktualisiert (halten, sperren, Kanal-Display, Presets, MIDI-Displays)
+- intern: Hinweis: Als Effektname wird vorerst der selbst vergebene Preset-Name gezeigt. Echte Effektnamen des DNAfx gibt es erst nach Klaerung F9/F10 (SysEx)
+
+v0.1.7.0 · Build 53 · 21.11.2026 19:30
+- intern: Update-Version: Zaehlung auf 0.1.7.0 erhoeht (Befehl "update"), keine funktionalen Aenderungen
+
+v0.1.6.4 · Build 52 · 21.11.2026 19:20
+- neu: Knopf "Support" in der Kopfzeile oben rechts (links neben der Gluehbirne), als farbiges Display (Neonpink). Er oeffnet das Fenster "Support & Social Media" nach Regelwerk: kurzer Text "Fragen, Probleme oder Ideen zu RoutedMidi? ...", Knoepfe zu Instagram und TikTok (housi_666, oeffnen im Browser), darunter "Nutzungsbedingungen" und "Datenschutz". Schliessen mit dem Kreuz oder Esc. Neue Datei Source\SupportWindow.h
+- intern: Hinweis: "Nutzungsbedingungen" und "Datenschutz" sind vorerst gesperrt, die Rechtstexte-Fenster folgen spaeter (RoadMap)
+- besser: Tipp "Support" im Tipps-Fenster beschreibt den neuen Knopf. Die Geraet-/Theme-Displays oben links lassen dafuer etwas Platz
+
+v0.1.6.3 · Build 51 · 21.11.2026 18:50
+- besser: im Tipps-Fenster sind "Tutorial", "Alle aufklappen" und "Alle zuklappen" farbige Display-Knoepfe (Tutorial bleibt gesperrt bis zur Prerelease-Phase)
+- besser: Theme-Auswahl in zwei Schritten. Einstellungen > "Geraet und Theme": zuerst das Geraet per Display-Knopf waehlen ("H&B DNAfx GiT Pro"), darin oeffnet sich die Theme-Auswahl. Das bisherige Theme "Carbon" heisst jetzt "CARBON DNA" und wird nur gezeigt, wenn das Geraet H&B DNAfx GiT Pro gewaehlt ist. Gespeichert werden Geraet und Theme (alter Name "Carbon" wird automatisch zu "CARBON DNA")
+- neu: im Hauptfenster oben links zwei farbige Displays: GERAET (Petrol) mit dem gewaehlten Geraet und THEME (Magenta) mit dem gewaehlten Theme. Sie zeigen Aenderungen aus den Einstellungen sofort
+- besser: Tipps aktualisiert (Geraet und Theme, neue Theme-Auswahl)
+- intern: Hinweis: vorerst ist das Geraet H&B DNAfx GiT Pro voreingestellt, weil es das einzige ist
+
+v0.1.6.2 · Build 50 · 21.11.2026 18:10
+- neu: Update-Fenster: der Knopf "Installieren" ist von Anfang an sichtbar, aber gesperrt (abgedunkelt, ohne Glanz). Er wird erst klickbar, wenn der Download fertig und die Pruefsumme geprueft ist
+- neu: alle Knoepfe sind animierte Displays (Glas in eigener Farbe, laufender Glanz, Hover und Klick in Magenta, gesperrt = abgedunkelt): Zahnrad und Gluehbirne oben rechts (kleine Displays mit Symbol), Herunterladen, sowie alle Knoepfe in den Einstellungen und im Update-Fenster. Neue gemeinsame Datei Source\DisplayStyle.h
+- besser: die Display-Schrift (Race Pod) gilt jetzt auch im Einstellungs- und im Update-Fenster (Titel, Texte, Knoepfe)
+- besser: der Theme-Knopf ist aus dem Hauptfenster in die Einstellungen gewandert. Er zeigt das gewaehlte Theme, ein Klick klappt die Auswahl auf, dort steht der Knopf "Carbon" im Kohlefaser-Look (Auswahl wird gespeichert). Der Schalter "Automatische Updates" ist jetzt ein Display-Knopf (ein/aus)
+- besser: MIDI IN und MIDI OUT haben je drei Displays: Info (z. B. NOTE AN, KEINE NOTE EMPFANGEN, PROGRAMMWECHSEL, CONTROLLER), Note (Nummer und Name, bei Programmwechsel und Controller PC bzw. CC) sowie Kanal und Velocity (bei Controller Kanal und Wert). Zwei Zeilen: MIDI IN mit HOST, MIDI OUT mit ZUSTAND
+- besser: LED-Tasten sind weisse Gummitasten (leicht erhaben, weicher Glanz oben, warmer Rand) wie am PreSonus StudioLive. Gedrueckt leuchten sie kurz gruen, das gewaehlte Preset hat den magenta Rand. Tasten etwas hoeher (16 statt 14)
+- besser: Tipps aktualisiert (Gummitasten, Zeilen A bis D, MIDI-Displays, HOST und ZUSTAND, Theme in den Einstellungen, Installieren erst nach dem Download)
+
+v0.1.6.1 · Build 49 · 21.11.2026 17:20
+- neu: in der LED-Uebersicht steht links neben jeder LED-Zeile ihr Buchstabe A, B, C oder D (in beiden Banken und in beiden Zeilengruppen). Die LED-Spalten sind dafuer etwas schmaler geworden
+
+v0.1.6.0 · Build 48 · 21.11.2026 17:05
+- intern: Update-Version: Zaehlung auf 0.1.6.0 erhoeht (Befehl "update"), keine funktionalen Aenderungen
+
+v0.1.5.3 · Build 47 · 21.11.2026 16:55
+- besser: Schrift der Displays ist jetzt Race Pod Narrow Slight-Italic (Iconian Fonts), eingebettet. Gewaehlt aus fuenf Race-Pod-Varianten: die schmale Variante passt auch lange Anzeigen (z. B. NOTE 60 C3 KANAL 1 VEL 100) in die Displays, ist die am besten lesbare und hat die geringste Schraegstellung. Alle Zeichen (Umlaute, Ziffern, Satzzeichen) sind vorhanden
+- besser: Display-Beschriftungen (KANAL, MIDI IN, BANK, Preset-Nummern usw.) nutzen ebenfalls diese Schrift. Fenster (Tipps, Einstellungen, Download) und Texte unter den Displays bleiben in Inter
+- intern: neu im Projektordner: Fonts\RacePodNarrowSlightItal.ttf und Fonts\RacePod-HINWEIS.txt (Lizenz noch nicht geprueft)
+
+v0.1.5.2 · Build 46 · 21.11.2026 16:30
+- fix: die Schrift Inter wurde im Plugin nicht uebernommen (Vergleich mit StageMate im Screenshot). Ursache vermutet: JUCE hat die Schrift ueber den Namen gesucht und ist auf eine Systemschrift zurueckgefallen. Jetzt wird die eingebettete Inter-Datei (Regular und Bold) ausdruecklich als Schrift uebergeben, in allen Displays, Labels sowie im Tipps-, Einstellungs- und Download-Fenster
+- intern: Hinweis: StageMate laedt Inter ueber Google Fonts (400 bis 700). Im Plugin ist Inter fest eingebettet, das Plugin braucht kein Internet dafuer
+
+v0.1.5.1 · Build 45 · 21.11.2026 16:10
+- besser: das Glanzband hat auf allen Displays denselben Winkel (Steigung 0,7, ca. 35 Grad) und ist deutlich schraeger. Es ist ein gemeinsames Band und setzt sich von Display zu Display fort. Ein Durchgang dauert jetzt ca. 11 s
+- besser: Kohlefasergewebe doppelt so grob (Kachel 12 x 12 statt 6 x 6, also doppelte Laenge und Hoehe je Wuerfel)
+- neu: die sieben Displays haben je eine eigene dunkel leuchtende Hintergrundfarbe: Kanal Indigo, Uebersicht Blau, MIDI IN Violett, MIDI OUT dunkles Neonpink, HOST Wein, ZUSTAND Petrol, THEME Magenta. Dunkler Verlauf mit weichem Leuchten in der Mitte und farbigem Rand
+- neu: Klick auf das Theme-Display oeffnet ein Menue ueber dem Display mit den Themes als Knoepfen. Im Moment nur "Carbon", im Kohlefaser-Look, mit Auswahlmarke. Klick auf den Knopf waehlt das Theme (wird gespeichert), Klick daneben schliesst das Menue. Das Theme-Display zeigt den Namen des gewaehlten Themes
+- besser: entfernt die Fehlermeldung "Themes werden in einer zukuenftigen Version implementiert" (und ihr zweites Display)
+
+v0.1.5.0 · Build 44 · 21.11.2026 15:20
+- intern: Uhrzeit liegt vor Build 43 (15:40). Richtige Zeit unbekannt, nicht geaendert (Pruefung 28.11.2026)
+- intern: Update-Version: Zaehlung auf 0.1.5.0 erhoeht (Befehl "update"), keine funktionalen Aenderungen
+- intern: bestaetigt: Display-Schrift bleibt Inter fett (die Schrift von StageMate ist ebenfalls Inter)
+
+v0.1.4.3 · Build 43 · 21.11.2026 15:40
+- fix: falsche Schrift. Razor Ephinea (aus SetlistCreator) ist wieder entfernt (Datei und Lizenzhinweis aus dem Projekt genommen). Die Displays nutzen jetzt Inter fett, wie die Werte-Displays in Shuttered
+- besser: MIDI IN und MIDI OUT zeigen die Note, die gerade ankommt bzw. gesendet wird (Note, Name, Kanal, Velocity). Ist keine Note aktiv, steht "KEINE NOTE EMPFANGEN" bzw. "KEINE NOTE GESENDET". Kurze Noten bleiben ca. 0,5 s lesbar. Andere Meldungen (z. B. Program Change) erscheinen ca. 1 s
+- besser: der Glanz ist jetzt eine Animation: ein weiches, schraeges Lichtband laeuft langsam (ca. 9 s pro Durchgang) von links nach rechts ueber alle Displays. Dazu bleibt ein schwacher fester Glanz oben
+- besser: der Theme-Knopf ist ein Display (Glas, Glanz, Hover in Magenta). Die Fehlermeldung erscheint in einem zweiten Display rechts daneben und verschwindet nach 8 s
+- besser: Hintergrund als Kohlefasergewebe (Stil wie in Shuttered)
+- intern: Hinweis: Fonts\RazorEphinea.ttf und Fonts\RazorEphinea-LICENSE.txt liegen aus Build 42 noch im Ordner und werden nicht mehr gebraucht (von Hand loeschen)
+
+v0.1.4.2 · Build 42 · 21.11.2026 15:00
+- neu: Schrift aus SetlistCreator (Razor Ephinea, Display-Schrift, Open Font License) fuer alle Displays. Inter bleibt fuer Knoepfe und Texte
+- besser: Fenster ist breit (Standard 1180 x 640), die Breite laesst sich frei aendern (bis Vollbild im Plugin-Bereich von Reaper), die Hoehe bleibt 640. Alle Displays und die LED-Flaeche folgen der Breite, die LEDs passen sich der Breite an
+- besser: LEDs etwas hoeher (14 statt 9, Abstand 26), das LED-Display ist 300 hoch
+- neu: die Displays haben einen Glanz (gewoelbte Spiegelung oben und heller Lichtrand)
+- besser: MIDI IN, MIDI OUT, Host (Takt) und Zustand (Play/Stop) sind jetzt vier eigene Displays in einer Zeile unter dem LED-Display
+- neu: Tipps-Knopf (Gluehbirne) oben rechts neben dem Zahnrad. Das Tipps-Fenster folgt der Vorlage im Regelwerk (Titel, Hinweis "mit Claude (KI) erstellt", Tutorial gesperrt bis zur Prerelease, Alle aufklappen/zuklappen, Kategorien "Diese Seite" und "Allgemein"). Inhalte: kurze Tipps zu den vorhandenen Funktionen, werden mit jeder neuen Funktion ergaenzt
+- besser: entfernt der magenta Strich oben links
+- intern: Hinweis: Fenstergroesse wird neu gespeichert (die gespeicherte Groesse der Builds 39 bis 41 wird ignoriert)
+
+v0.1.4.1 · Build 41 · 21.11.2026 14:25
+- fix: build.bat blieb nach einem fehlgeschlagenen ersten Lauf (Visual Studio fehlte noch) beim falschen Generator NMake haengen ("CMAKE_C_COMPILER not set"), auch nachdem Visual Studio installiert war. build.bat loescht jetzt einen alten Build-Ordner, der nicht zu Visual Studio passt, und baut neu auf
+
+v0.1.4.0 · Build 40 · 21.11.2026 14:10
+- intern: Update-Version (Befehl "update"): Zusammenfassung seit v0.1.3.0 (Build 35): Ausloesenote und LED-Knoepfe, Version und Build am unteren Rand, 4-stellige Versionsnummer, Uebersicht beider Banken (Bank 0 links, Bank 1 rechts) als einzige LED-Anzeige im Glas-Stil, skalierbares Fenster mit Mausrad-Zoom, Korrektur des Zeichens "·"
+- intern: keine weiteren Codeaenderungen gegenueber v0.1.3.4 (Build 39)
+
+v0.1.3.4 · Build 39 · 21.11.2026 -
+- intern: Eintrag stand bis 28.11.2026 doppelt als "v0.1.4.0 · Build 40 · 21.11.2026 14:30". Laut Eintrag v0.1.4.0 gehoeren diese Aenderungen zu v0.1.3.4 (Build 39), die Uhrzeit ist unbekannt
+- besser: die erste LED-Anzeige (128 LEDs mit Noten) und der Haken "Bank 2" sind entfernt. Die Uebersicht mit Bank 0 (links) und Bank 1 (rechts) ist jetzt die einzige LED-Anzeige. Sie ist horizontal und vertikal groesser, die LEDs sind etwas groesser (16 x 9 statt 11 x 5), die Preset-Nummern 1-64 stehen ueber den Spalten
+- besser: die LED-Flaeche wird als Glas-Display dargestellt (Stil wie bei Shuttered), der Rest des Geraets bleibt im Carbon-Stil
+- neu: Das Fenster ist frei skalierbar (Seitenverhaeltnis bleibt) und fuellt die Flaeche. Mausrad ueber dem Fenster zoomt (50 % bis 250 %), der Zoom wird gespeichert
+- fix: das Zeichen "·" erschien als "Â·" (Zeichensatzfehler im Quelltext) in der Versionszeile und in den Bank-Titeln
+- intern: Hinweis: die Zoom-Funktion ist neu geschrieben, da der Quelltext von Shuttered hier nicht vorliegt. Bei Abweichungen vom Verhalten in Shuttered bitte melden
+
+v0.1.3.3 · Build 38 · 21.11.2026 12:55
+- neu: zweite LED-Anzeige unter der Hauptanzeige mit allen LEDs beider Banken. Bank 0 (1A-32D) links, Bank 1 (33A-64D) rechts, getrennt durch eine Linie und je eine Ueberschrift
+- neu: die LEDs der Uebersicht sind ebenfalls Knoepfe: Klick waehlt die Bank, sendet die Note der LED-Nummer und leuchtet ca. 0,25 s gruen. Das aktuell gewaehlte Preset ist magenta umrandet
+- intern: Fenster 770 px hoch
+
+v0.1.3.2 · Build 37 · 21.11.2026 11:30
+- neu: unten am Fensterrand werden Version und Build angezeigt
+- besser: entfernt Regler "Kanal", "Program Change" und "Ausloesenote" sowie der Knopf "Ausloesenote senden"
+- besser: jede der 128 LEDs ist jetzt ein Knopf. Klick sendet die Note mit der LED-Nummer (0-127, Spalte x 4 + Zeile A-D) auf dem gespeicherten Kanal (Standard 1) und leuchtet ca. 0,25 s gruen. Das Display zeigt den Preset-Namen der LED. Die Bank-Auswahl bleibt (bestimmt die Namen 1A-32D oder 33A-64D)
+- besser: groesserer Abstand zwischen den LEDs (Hoehe des LED-Felds 184 px)
+- intern: Annahme: LED-Nummer = Notennummer und Kanal 1. Mit dem DNAfx pruefen und bei Bedarf anpassen
+
+v0.1.3.1 · Build 36 · 21.11.2026 10:45
+- neu: Versionsnummer mit vier Zahlen (Major.Minor.Patch.Revision). Die Update-Pruefung vergleicht alle vier Zahlen
+- intern: Versionsregel: jede Aenderung erhoeht die letzte Zahl automatisch. Bei "update" (Aufforderung von Housi) wird die dritte Zahl erhoeht und die letzte wieder auf 0 gesetzt
+- intern: JUCE/VST3 bekommt nur die ersten drei Zahlen (technische Einschraenkung), Setup-Dateiname und Anzeige nutzen alle vier
+- fix: Compiler-Warnung in queueNote (Parametername verdeckte Klassenmember)
+
+v0.1.3 · Build 35 · 21.11.2026 10:30
+- neu: Ausloesenote. Regler "Ausloesenote" (0-127) und Knopf "Ausloesenote senden" ersetzen den gesperrten Preset-Knopf. Gesendet wird auf dem gewaehlten Kanal: Note On (Velocity 100), nach ca. 100 ms Note Off. Der Wert wird im Projekt gespeichert
+- intern: Platzhalter: Standardnote 60, Velocity 100 und 100 ms Laenge sind Annahmen. Die richtigen Werte fuer das DNAfx Git Pro muessen mit dem Geraet geprueft werden
+- intern: Fenster 730 px hoch
+
+v0.1.3 · Build 34 · 20.11.2026 01:10
+- besser: Knopf "Preset senden" bleibt sichtbar, ist aber vorerst ohne Funktion (gesperrt). Das DNAfx schaltet das Preset per Ausloesenote, ein Senden bei gestoppter Wiedergabe ist daher nicht noetig
+
+v0.1.3 · Build 33 · 20.11.2026 01:00
+- neu: MIDI-Monitor. Das Plugin liest alle MIDI-Nachrichten der Spur (Anzeige "MIDI IN" mit Zaehler und letzter Nachricht) und zeigt alles, was es weitergibt oder selbst sendet ("MIDI OUT")
+- intern: bestaetigt im Code: eingehendes MIDI wird unveraendert durchgereicht, der Preset-Knopf fuegt Bank (CC0) und Program Change hinzu
+- neu: Reaper-Test.md (Pruefablauf fuer Lesen und Senden in Reaper)
+- intern: Fenster etwas hoeher (690 px)
+
+v0.1.3 · Build 32 · 20.11.2026 00:40
+- neu: Download-Fenster mit Ladebalken, Prozentzahl und MB-Anzeige. Start nur auf Knopfdruck ("Herunterladen" im Hauptfenster oder in den Update-Einstellungen), Abbrechen moeglich
+- neu: Pruefsumme (SHA-256) der heruntergeladenen Setup-Datei wird mit der von GitHub gemeldeten verglichen, bei Abweichung wird die Datei verworfen
+- neu: nach dem Download Button "Installieren" startet das Setup (Installationsfenster mit Ladebalken kommt vom Inno-Setup-Assistenten). Es wird nie automatisch installiert
+- intern: Update-Funktion bestaetigt: Version aus Release-Datei, Tag v0.1.2 (Build 31)
+
+v0.1.2 · Build 31 · 20.11.2026 00:25
+- besser: Update-Pruefung liest die Version aus dem Dateinamen der Setup-Datei im Release (z. B. RoutedMidi-Setup-v0.1.2-Build31.exe), der Tag des Releases darf frei heissen (z. B. "RoutedMidi"). Ohne passende Datei wird der Tag als Version verwendet
+
+v0.1.2 · Build 30 · 20.11.2026 00:20
+- besser: Setup-Dateiname mit "v" vor der Version (RoutedMidi-Setup-v0.1.2-Build30.exe)
+
+v0.1.2 · Build 29 · 20.11.2026 00:20
+- neu: Schrift Inter (wie StageMate und Shuttered) eingebettet, gilt im Hauptfenster und im Einstellungsfenster (Lizenz: SIL OFL, Fonts/Inter-LICENSE.txt)
+
+v0.1.2 · Build 28 · 20.11.2026 00:05
+- intern: Uhrzeit liegt vor Build 27 (00:20). Richtige Zeit unbekannt, nicht geaendert (Pruefung 28.11.2026)
+- neu: Version 0.1.2, damit der Update-Test funktioniert. Auf GitHub gab es nur das Release v0.1.0 (mit dem Setup 0.1.1 darin); die Update-Funktion vergleicht das Tag mit der installierten Version, daher meldete sie "Aktuell"
+- intern: Hinweis: Tag des Releases muss immer der Versionsnummer des angehaengten Setups entsprechen
+
+v0.1.1 · Build 27 · 20.11.2026 00:20
+- neu: Zahnrad-Button oben rechts oeffnet das Einstellungsfenster
+- neu: im Fenster Button "Update-Einstellungen" mit Kontrollkasten "Automatische Updates aktiviert" (Standard: aus) und Button "Update suchen"
+- besser: der Update-Button im Hauptfenster entfaellt. Bei aktivierter Automatik wird beim Oeffnen nur geprueft und ein Hinweis samt Download-Button gezeigt, es wird nichts automatisch installiert
+- neu: Einstellungsdatei im Benutzerprofil (RoutedMidi.settings)
+
+v0.1.1 · Build 26 · 19.11.2026 23:55
+- neu: Version 0.1.1, damit die Update-Funktion im Programm die neue Version erkennt (der Vergleich laeuft ueber die Versionsnummer, nicht ueber die Build-Nummer)
+- intern: enthalten: Design Carbon mit Magenta, Display, LED-Feld, Installer-Start-Fix (Builds 24 und 25)
+
+v0.1.0 · Build 25 · 19.11.2026 23:50
+- neu: Display oben mittig (glaenzend, zeigt aktiven Kanal und Preset-Name). Wechsel auf Geraeteeffekt oder eigene Kanal-Beschriftung folgt spaeter
+- neu: LED-Feld mit 2 Zeilen x 16 Spalten (Beschriftung 1-16 und 17-32), je 4 LEDs untereinander (A-D). Vorerst alle dunkel. Farben (gruen aktiv, rot inaktiv, blau nicht belegt) und Bedeutung werden spaeter festgelegt
+- fix: Installer startete die gewaehlte Anwendung (Standalone oder Reaper) nicht. Start jetzt nach dem Fertigstellen, mit normalen Benutzerrechten
+- intern: Fenster 560x620
+
+v0.1.0 · Build 24 · 19.11.2026 23:05
+- neu: Design nach Theme Carbon (Hintergrund mit Verlauf, dunkle Karte, Rahmen). Produktakzent Magenta
+- intern: Carbon-Werte vorerst direkt im Editor, Modul folgt nach Fertigstellung in Shuttered
+
+v0.1.0 · Build 23 · 19.11.2026 21:00
+- neu: Theme-Button in der Oberflaeche. Zeigt vorerst die Meldung, dass Themes in einer zukuenftigen Version implementiert werden (Theme "Carbon", siehe Carbon-Theme.md)
+- intern: Fenstergroesse auf 420x380 erhoeht, damit die neue Zeile Platz hat
+
+v0.1.0 · Build 22 · 18.11.2026 02:10
+- besser: Zeichensalat in Oberfläche behoben (Umlaute und Gedankenstrich in Texten durch ASCII ersetzt: pruefen, oeffnen, verfuegbar, 33A-64D)
+- intern: Test in Reaper: Update-Button verbindet mit GitHub, meldet "Noch kein Release"
+
+v0.1.0 · Build 21 · 18.11.2026 01:30
+- neu: Installer endet mit Auswahl: nur beenden, Standalone-App starten oder DAW (Reaper) starten. Reaper wird am Standardort C:\Program Files\REAPER (x64) gesucht
+- besser: Der frühere Startknopf "Standalone starten" im Installer wurde durch diese Auswahl ersetzt
+- neu: RoadMap-Eintrag "Infoseite (Vorlage)" für alle Projekte, mit Vorlage StageMate
+
+v0.1.0 · Build 20 · 18.11.2026 01:12
+- besser: Update-Prüfung zeigt auf das Repo github.com/housi666/RoutedMidi (vorher Housi-RoutedMidi). Gilt auch für Installer-Links und Website
+- intern: Build 20 noch nicht gebaut
+
+v0.1.0 · Build 19 · 17.11.2026 18:35
+- besser: Warnung C4458 behoben (lokale Variable playHead umbenannt, Verhalten unverändert)
+- intern: Build 18 kompiliert ohne Fehler, Installer erstellt, Update-Button wurde gebaut
+- besser: RoadMap auf den aktuellen Stand gebracht (Phase 1: Build 19 kompiliert, Reaper-Test offen)
+- intern: Update-Button prüft nur auf Knopfdruck, bis zum ersten GitHub-Release meldet er "Noch kein Release"
+
+v0.1.0 · Build 18 · 17.11.2026 18:20
+- neu: Update-Button in der Oberfläche. Prüft nur auf Knopfdruck das neueste GitHub-Release und zeigt, ob eine neuere Version existiert
+- neu: "Download öffnen" öffnet die Release-Seite im Browser. Der Installer wird nicht automatisch geladen oder gestartet
+
+v0.1.0 · Build 17 · 17.11.2026 17:50
+- neu: RoadMap-Eintrag (WICHTIG): zeitgesteuerte Programmwechsel nach Takt oder Zeit, z. B. ab Takt 33 von Distortion auf Clean
+
+v0.1.0 · Build 16 · 17.11.2026 17:45
+- neu: Installer (installer/RoutedMidi.iss, Inno Setup) wie bei Shuttered. Gleiche AppId: neue Version ersetzt die alte, also Update durch Neuinstallation
+- neu: build.bat erstellt den Installer automatisch, wenn Inno Setup installiert ist
+- besser: build.bat liest Version, Build und Phase korrekt aus CMakeLists.txt (vorher falsche Token-Nummern)
+- intern: Build-Nummer 16 in CMakeLists.txt
+
+v0.1.0 · Build 15 · 17.11.2026 17:20
+- besser: RoadMap um Eintrag WebApps (optional) erweitert: gemeinsame Plattform mit einem Login für alle WebApps (Stagemate, Creator, Downloadfunktion, Plugins und weitere)
+- intern: RoadMap-Kopfzeile auf Build 15 nachgeführt
+
+v0.1.0 · Build 14 · 17.11.2026 16:05
+- besser: Lizenzcheck auf JUCE-8-Stand aktualisiert. Korrektur: Starter-Grenze ist 20.000 $ pro Jahr (vorher falsch mit 50.000 USD angegeben)
+- neu: Hinweis, dass bei Einzelpersonen Spenden zur Umsatzgrenze zählen (F8 betroffen)
+
+v0.1.0 · Build 13 · 17.11.2026 15:47
+- intern: StudioLive 16.0.2 hat MIDI IN und MIDI OUT, Teil von F11 beantwortet (Windows-Port noch offen)
+
+v0.1.0 · Build 12 · 17.11.2026 15:46
+- intern: Signalweg korrigiert: DNAfx hängt per MIDI am StudioLive, das StudioLive hängt per USB am Rechner mit Reaper
+
+v0.1.0 · Build 11 · 17.11.2026 15:43
+- intern: Uhrzeit liegt vor Build 10 (15:45). Richtige Zeit unbekannt, nicht geaendert (Pruefung 28.11.2026)
+- intern: Testsetup protokolliert (Reaper, PreSonus StudioLive 16.0.2, USB zum DNAfx GiT Pro)
+- intern: Test wegen fehlender Kabel verschoben, wird später durchgeführt
+
+v0.1.0 · Build 10 · 17.11.2026 15:45
+- neu: build.bat (Aufbau wie Shuttered, ohne Installer)
+- neu: Testplan-Reaper.txt mit zehn Prüfschritten für Phase 1
+- neu: Lizenzcheck.md zu JUCE (Recherche-Stand, vor Veröffentlichung im Originaltext prüfen)
+- neu: Releases/Release-Notes-0.1.0.md (intern)
+
+v0.1.0 · Build 9 · 17.11.2026 14:50
+- neu: Phase 1 freigegeben. Grundgerüst als Quellcode: VST3 und Standalone (CMake, JUCE 8.0.4 wie Shuttered)
+- neu: MIDI-Zuordnung DNAfx GiT Pro im Core (Preset-Name, Bank per CC0 vor Program Change)
+- neu: Platzhalter-Oberfläche: Kanal, Program Change, Bank-Umschalter, Preset senden, Host-BPM und Transport
+- neu: Transport und Tempo werden vom Host abgefragt
+- intern: Nicht kompiliert und nicht in Reaper getestet (keine Build-Umgebung in dieser Sitzung)
+- Unbekannt: Framework und Lizenz (F2) bleiben offen, JUCE wurde als Annahme übernommen
+
+v0.1.0 · Build 8 · 17.11.2026 13:58
+- neu: Designkonzept (Designkonzept.md) aus Housi-Shuttered abgeleitet: Schrift Inter, Farbsystem, Hell/Dunkel/Auto, Bausteine
+- neu: Akzentfarbe als Vorschläge A bis C dokumentiert (F13 offen)
+- intern: Akzentfarbe bleibt je Produkt getrennt (Regelwerk)
+
+v0.1.0 · Build 7 · 17.11.2026 13:53
+- intern: Uhrzeit liegt vor Build 6 (13:55). Richtige Zeit unbekannt, nicht geaendert (Pruefung 28.11.2026)
+- intern: Offener Punkt F14 aufgenommen: alte Dateien Nötige Änderungen.txt und Zukünftige Features.txt werden später von Housi gelöscht
+
+v0.1.0 · Build 6 · 17.11.2026 13:55
+- besser: Nötige Änderungen und Zukünftige Features in RoadMap.txt zusammengeführt (Fahrplan, Eigene Einträge, Offen, Zukunft, Erledigt)
+- intern: Dokumentstruktur nach Regelwerk ab 17.11.2026 umgesetzt
+- Unbekannt: Die alten Dateien Nötige Änderungen.txt, Zukünftige Features.txt und Roadmap.txt sind ersetzt, können aber nicht von Claude gelöscht werden
+
+v0.1.0 · Build 5 · 17.11.2026 13:52
+- besser: Funktionsliste an die Architektur angepasst (MVP ohne eigene Gerätekommunikation, Standalone als eigene Phase)
+- intern: Funktionen für Parameter und Visual FX Chain mit F9, F10 und F7 verknüpft
+
+v0.1.0 · Build 4 · 17.11.2026 13:15
+- besser: Machbarkeitsanalyse und Roadmap an die Architekturentscheidung angepasst (DAW übernimmt Gerätekommunikation, Standalone später)
+- besser: Phasen neu gegliedert, Standalone nach dem MVP
+- intern: Uebersicht über offene Punkte F9–F13 aktualisiert
+
+v0.1.0 · Build 3 · 17.11.2026 13:12
+- besser: Aufbau wie Housi-Shuttered übernommen (Formate, GitHub, Versionierung, Phasen); Aussehen offen
+- intern: Offene Fragen F12 erledigt, F13 neu
+
+v0.1.0 · Build 2 · 17.11.2026 12:45
+- neu: Geräte-Handbuch DNAfx GiT Pro ausgewertet (Presets, PC, CC, MIDI-Settings)
+- besser: Architekturentscheidung, DAW übernimmt Gerätekommunikation (F4 erledigt)
+- neu: Offene Punkte SysEx und Parameter in Klärung (F9, F10)
+- Unbekannt: SysEx und Parameter des DNAfx Git Pro
+
+v0.1.0 · Build 1 · 17.11.2026 12:30
+- neu: Projektgerüst angelegt (Housi-RoutedMidi)
+- neu: Machbarkeitsanalyse (Machbarkeitsanalyse.md)
+- neu: Funktionsliste (Funktionen.txt), Roadmap (Roadmap.txt), Zukünftige Features.txt
+- neu: Nötige Änderungen.txt mit offenen Fragen
+- intern: Phase 0 (Machbarkeit) gestartet, keine Programmierung
+- Unbekannt: Gerätedaten DNAfx Git Pro fehlen noch

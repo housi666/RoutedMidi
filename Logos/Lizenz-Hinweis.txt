@@ -1,0 +1,6 @@
+RoutedMidi v0.2.11.2 · Build 98 · 29.11.2026 · Pre-Alpha (Phase 1)
+Titel-Grafik RoutedMidi-Titel.svg: Buchstaben (nur Umrisse, keine Schriftdatei) der Schrift "Over There", Imagex 2013.
+Lizenz laut Schriftdatei: "Free for personal use ONLY". Vor einer oeffentlichen Verteilung (GitHub) Erlaubnis des Autors einholen
+oder die Grafik ersetzen. Stand 22.11.2026: nicht geklaert. Die Schriftdatei selbst liegt nicht im Projekt und wird nicht mitgeliefert.
+Shuttered-Titel.svg (Cyan, gleiche Schrift, gleiche Lizenzlage) gehoert zum Projekt Shuttered und liegt seit 29.11.2026 nicht mehr hier.
+Housi-Logo-Weiss.svg / Housi-Logo-Schwarz.svg: eigenes Logo von Housi (Weiss wird im Plugin unten rechts gezeigt).

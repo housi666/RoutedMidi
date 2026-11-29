@@ -1,0 +1,55 @@
+RoutedMidi v0.1.0 · Build 1 · 17.11.2026 · Phase 0 (Pre-Alpha)
+Funktionsliste · Stand: 17.11.2026 (v0.1.0) · Planung, keine Umsetzung
+
+Priorität: WICHTIG = für die erste funktionsfähige Version nötig · MITTEL = verbessert den Workflow · OPTIONAL = Komfort · ZUKUNFT = spätere Versionen
+
+-----------------------------------------------------------------
+WICHTIG
+-----------------------------------------------------------------
+- VST3-Plugin (Reaper als Referenz): erzeugt Grundgerüst, damit überhaupt getestet werden kann
+- Standalone-App: eigenständige Ausgabe, MIDI-Geräteauswahl
+- MIDI-Eingang und -Ausgang im Plugin
+- Transport- und Tempo-Sync zur DAW-Timeline
+- Gerätekommunikation über MIDI-Port mit Warteschlange (SysEx-fähig)
+- Geräteprofil-Loader (Datendateien, kein Code pro Gerät)
+- Geräteprofil DNAfx Git Pro (erst nach Vorlage der Gerätedaten)
+- Piano Roll Grundfunktion: Noten setzen, verschieben, löschen, Länge, Velocity
+- Controller-Anzeige Grundfunktion (CC-Werte ansehen)
+- Speicherung von Plugin-Zustand im DAW-Projekt
+- Changelog im Programm sichtbar (Typen: neu, besser, fix, intern)
+Begründung: Ohne diese Punkte gibt es keine lauffähige, testbare Version.
+
+-----------------------------------------------------------------
+MITTEL
+-----------------------------------------------------------------
+- Controller-Editor (Kurven zeichnen, bearbeiten)
+- Parameter grafisch darstellen (gerätespezifische Werte aus Profil)
+- Presets speichern und laden (Plugin-intern)
+- Gerätestatus und Verbindungsanzeige (Timeouts sichtbar)
+- Visual FX Chain als Anzeige (statisch, aus Geräteprofil)
+- Undo/Redo für Piano Roll und Controller
+- Quantisierung und Raster-Einstellungen
+Begründung: Verbessern den Alltag deutlich, sind aber für den ersten Test nicht zwingend.
+
+-----------------------------------------------------------------
+OPTIONAL
+-----------------------------------------------------------------
+- Farb- und Anzeigeoptionen (Hell/Dunkel, passend zum Housi-Stil)
+- Tastaturkürzel-Konfiguration
+- Mehrsprachigkeit (Deutsch zuerst, Englisch später)
+- Import/Export von MIDI-Dateien
+- Geräte-Snapshots als Datei
+Begründung: Komfort, nur bei ausreichend Zeit.
+
+-----------------------------------------------------------------
+ZUKUNFTIGE FEATURES
+-----------------------------------------------------------------
+- Weitere Effektgeräte über zusätzliche Geräteprofile
+- Erweiterte Live-Steuerung und Setlist-Modus
+- Erweiterte Preset-Bibliothek
+- MIDI-Snapshot und A/B-Vergleich
+- Erweiterte Visualisierung und Automation
+- Dynamische Visual FX Chain (nur mit Gerätefeedback)
+- Weitere Plugin-Formate (CLAP) und weitere DAWs
+- macOS-Unterstützung (AU), falls gewünscht
+Begründung: Setzen funktionierende Basis und Gerätedaten voraus.

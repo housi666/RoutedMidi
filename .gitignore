@@ -1,0 +1,34 @@
+# RoutedMidi v0.2.11.2 · Build 98 · 2026-11-29 · .gitignore
+# Was nicht ins Repo gehoert. Gilt nur fuer neue Dateien: bereits getrackte Dateien
+# muessen einmal aus dem Index genommen werden (siehe RoadMap F15).
+
+# Build-Ergebnisse (build.bat erzeugt sie neu, JUCE wird beim Build geladen)
+build/
+build_log.txt
+
+# Fertige Dateien: gehoeren ins GitHub-Release, nicht in den Code
+fertig/
+installer/Output/
+*.exe
+*.vst3
+
+# Reaper-Projekte und Audio von Housi (privat, Samples mit fremden Lizenzen)
+.rpp/
+Backups/
+*.rpp
+*.rpp-bak
+*.reapeaks
+*.reapindex
+*.wav
+*.mp3
+*.flac
+
+# Visual Studio und Editoren
+.vs/
+*.user
+*.suo
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
