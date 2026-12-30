@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.8 · Build 104 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Lauftext fuer die LED-Uebersicht: Schrift 5 x 7 Punkte, Spalten als Bitmuster (Bit 0 = oberste Zeile).
 // Die Uebersicht ist 32 Spalten (Bank 0 und Bank 1 nebeneinander) x 8 Zeilen (zwei Gruppen mit je A bis D).
 #pragma once

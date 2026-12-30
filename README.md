@@ -1,4 +1,4 @@
-RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 · Pre-Alpha (Phase 1)
+RoutedMidi v0.2.11.8 · Build 104 · 30.12.2026 · Pre-Alpha (Phase 1)
 
 # RoutedMidi
 
@@ -19,6 +19,10 @@ MIDI-Plugin für Reaper (VST3 und Standalone, Windows), um Gitarren-Effektgerät
 1. Unter [Releases](https://github.com/housi666/RoutedMidi/releases) die Setup-Datei laden und ausführen.
 2. In Reaper das Plugin auf einer MIDI-Spur einfügen.
 3. Die MIDI-Ausgabe der Spur auf das Interface legen, an dem das Gerät per MIDI-Kabel hängt.
+
+## Schriften
+
+Logo-Schrift: Hypik von Matt Cole Wilson, https://mattcolewilson.com/resources
 
 ## Support
 

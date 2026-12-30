@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.8 · Build 104 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Platzhalter-Oberfläche. Das Design wird später besprochen (F13, Designkonzept.md).
 #pragma once
 

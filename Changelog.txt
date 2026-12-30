@@ -3,6 +3,11 @@ Neueste Version zuerst. Zeiten = Schweizer Zeit
 
 ** PRE-ALPHA **
 
+v0.2.11.8 · Build 104 · 30.12.2026 17:59
+- intern: README: Abschnitt Schriften mit dem Quellenhinweis zur Logo-Schrift Hypik (Regel P59). Im Programm folgt er mit dem Rechtstexte-Fenster
+- intern: CLAUDE.md: gemeinsame Regeln stehen im Repo Claude-Rules, Releases macht Claude nach Rueckfrage bei Housi
+- intern: Programm unveraendert gegenueber Build 103, darum nicht gebaut und kein Release
+
 v0.2.11.7 · Build 103 · 30.12.2026 17:32
 - intern: unbenutzten Code entfernt (wie Shuttered und Drummed): queueNote mit der alten Note-Off-Technik nach 100 ms, describe, anyLitBefore, setGlow, folderFound, count (Preset-Namen), numBanks, numPrograms. presetMessages, Tap Tempo, Play und Stop bleiben fuer das DNAfx
 - intern: Projektordner aufgeraeumt (auf Anweisung von Housi in den Papierkorb): Releases\ (Notizen zu 0.1.0), Logos\Housi-Logo-Weiss.svg, Logos\Housi-Logo-Schwarz.svg

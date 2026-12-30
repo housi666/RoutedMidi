@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.8 · Build 104 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Auswahlfenster fuer GERAET (alle Geraete) und THEME (nur die Themes des gewaehlten Geraets).
 // Geoeffnet wird es mit einem Klick auf das jeweilige Display oben links im Hauptfenster.
 #pragma once

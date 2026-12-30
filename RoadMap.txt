@@ -1,5 +1,5 @@
-RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 17:32 · Phase 1 (Pre-Alpha)
-RoadMap · Stand: 30.12.2026 (v0.2.11.7) · kurz und knapp
+RoutedMidi v0.2.11.8 · Build 104 · 30.12.2026 17:59 · Phase 1 (Pre-Alpha)
+RoadMap · Stand: 30.12.2026 (v0.2.11.8) · kurz und knapp
 Zeiten = Schweizer Zeit · Aufwand = Richtwert · Umsetzung erst nach Freigabe durch Housi
 
 Aufbau wie Housi-Shuttered (VST3 und Standalone, Windows, Reaper, GitHub).
@@ -11,7 +11,7 @@ FAHRPLAN
 --------
 [x] Phase 0  Machbarkeit und Projektgerüst (aktuell, 1–2 Tage)
 [ ] Phase 1  Core und VST3-Grundgerüst, MIDI-Ausgabe, Test in Reaper (1–2 Wochen)
-             → PAUSE seit 28.11.2026, bis Housi die Kabel hat (danach zuerst Reaper-Test mit dem DNAfx). Stand Build 103 (Oberflaeche mit Displays, Presets, Tuner, Preset-Namen aus dem DNAfx-Ordner, LED-Lauftext). Installer und Update-Button vorhanden. Reaper-Test (21.11.2026): MIDI-Eingaben kommen in Reaper an (Spur scharf, Play) und die MIDI-Aufnahme klappt. Offen: Test mit dem echten DNAfx (Kabel fehlen). CI-Workflow angelegt, wartet auf GitHub-Abrechnung
+             → PAUSE seit 28.11.2026, bis Housi die Kabel hat (danach zuerst Reaper-Test mit dem DNAfx). Stand Build 104 (Oberflaeche mit Displays, Presets, Tuner, Preset-Namen aus dem DNAfx-Ordner, LED-Lauftext). Installer und Update-Button vorhanden. Reaper-Test (21.11.2026): MIDI-Eingaben kommen in Reaper an (Spur scharf, Play) und die MIDI-Aufnahme klappt. Offen: Test mit dem echten DNAfx (Kabel fehlen). CI-Workflow angelegt, wartet auf GitHub-Abrechnung
              → MIDI-Weg, Reihenfolge (21.11.2026): 1. Das Plugin muss in der DAW (Reaper) funktionieren. 2. Dann DAW an Plugin (MIDI von der Spur ins Plugin). 3. Von der DAW zum DNAfx laeuft der Weg einfach ueber Reaper und das Interface, dafuer braucht RoutedMidi keine Funktion. Kabel (DNAfx, StudioLive) dienen spaeter nur zur Ueberpruefung. Pruefablauf: Reaper-Test.md
 [ ] Phase 2  Piano Roll Grundfunktion (2–4 Wochen)
 [ ] Phase 3  Geräteprofil DNAfx Git Pro: Presets und CCs (1–2 Wochen)
@@ -65,7 +65,7 @@ OPTIONAL
 
 ZUKUNFT
 [x] Lizenz Titel-Schrift "Over There" (Imagex 2013, laut Datei "Free for personal use ONLY"): vor der oeffentlichen Verteilung klaeren (Autor fragen oder Grafik ersetzen). Erledigt 29.11.2026 (v0.2.11.3): Titel und Icon ersetzt durch die Schrift Hypik von Matt Cole Wilson, frei fuer private und kommerzielle Nutzung (Logos\Hypik-Lizenz.txt, Logos\Lizenz-Hinweis.txt)
-[ ] Nennung des Autors der Schrift Hypik (freiwillig, Lizenz verlangt es nicht): "Schrift Hypik von Matt Cole Wilson, mattcolewilson.com" im Rechtstexte-Fenster, wenn es gebaut wird (C)
+[~] Nennung des Autors der Schrift Hypik (Pflicht nach P59, im README erledigt in v0.2.11.8, offen im Programm): "Schrift Hypik von Matt Cole Wilson, mattcolewilson.com" im Rechtstexte-Fenster, wenn es gebaut wird (C)
 [ ] Titel oben links: der Hypik-Schriftzug ist flacher als der alte (11,5 : 1 statt 7,3 : 1) und erscheint im Platz 380 x 52 nur ca. 33 hoch. In Reaper pruefen, ob der Platz angepasst werden soll (C)
 [~] Tuner-Knopf (v0.2.10.2): sendet bei jedem Klick CC 27 = 127, keine Null-Funktion. Am Geraet ohne Kabel geprueft: Tuner mit gehaltener Taste D, Ende mit A, B, C oder D. Offen: Test in Reaper mit der MIDI-Spur RM, ob das Geraet auf CC 27 = 127 reagiert
 [~] Preset-Namen des DNAfx aus dem Ordner lesen (beschlossen 22.11.2026, Grundfunktion eingebaut in v0.2.9.1: Kanal-Display und EFFEKT zeigen den DNAfx-Namen, solange kein eigener Name vergeben ist; Ordner steht in der Einstellungsdatei unter dnaPresetDir, noch ohne Einstellungsfenster, alle 10 s neu gelesen): Das Plugin liest die .hb-Dateien aus C:\Program Files (x86)\Thomann GmbH\DNAfx GiT Pro\file (nur lesen, nie schreiben). Dateiname = Bank + Buchstabe + Name, z. B. 64D CALI NO RV.hb, 01 bis 64 mit je A bis D (256 Plaetze). Der Name steht auch in der Datei (JSON, Feld Preset102); der Dateikopf preset_name ist ueberall abc und taugt nicht. Zu klaeren: Ordner einstellbar machen (Standort kann abweichen), Anzeige im Kanal-Display neben Bank und LED, Verhalten wenn der Ordner fehlt oder gesperrt ist

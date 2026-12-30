@@ -1,12 +1,12 @@
-RoutedMidi v0.2.11.7 · Build 103 · 2026-12-30 · CLAUDE.md
+RoutedMidi v0.2.11.8 · Build 104 · 2026-12-30 · CLAUDE.md
 
 # RoutedMidi
 
 MIDI-Plugin (VST3 + Standalone, Windows, Reaper) zur Steuerung von Gitarren-Effektgeräten. Erstes Gerät: H&B DNAfx GiT Pro.
-Repo: github.com/housi666/RoutedMidi. Gemeinsame Regeln: ..\CLAUDE.md
+Repo: github.com/housi666/RoutedMidi. Gemeinsame Regeln: Repo Claude-Rules, Plugins\CLAUDE.md (Verweis in ..\CLAUDE.md)
 
 ## Stand
-- Pre-Alpha (Phase 1), aktuell v0.2.11.7 · Build 103. Pause seit 28.11.2026, bis die Kabel da sind; danach zuerst der Reaper-Test mit dem DNAfx.
+- Pre-Alpha (Phase 1), aktuell v0.2.11.8 · Build 104. Pause seit 28.11.2026, bis die Kabel da sind; danach zuerst der Reaper-Test mit dem DNAfx.
 - Fahrplan, offene Punkte und Ideen stehen in RoadMap.txt: zuerst lesen. Details zu jeder Version in Changelog.txt.
 - In Reaper getestet: MIDI kommt im Plugin an, Aufnahme klappt. Test mit dem echten DNAfx steht noch aus.
 
@@ -19,7 +19,7 @@ Repo: github.com/housi666/RoutedMidi. Gemeinsame Regeln: ..\CLAUDE.md
 ## Versionsregel (Ausnahme, gilt nur für RoutedMidi)
 - Vierstellig vX.Y.Z.R. Jede Änderung: R +1 automatisch.
 - Auf Housis Kommando „update“: alles nachführen, Z +1 und R = 0 (z. B. v0.1.3.x → v0.1.4.0). Danach startet Housi build.bat und lädt hoch.
-- Ein GitHub-Release pro Build, Tag vX.Y.Z.R, Setup RoutedMidi-Setup-vX.Y.Z.R-BuildN.exe. Releases macht Housi selbst.
+- Ein GitHub-Release pro Build, Tag vX.Y.Z.R, Setup RoutedMidi-Setup-vX.Y.Z.R-BuildN.exe. Releases macht Claude nach Rückfrage bei Housi (Housi, 30.12.2026).
 
 ## Wichtig zu wissen
 - Ordner „fertig“ enthält Housis Reaper-Projektdatei (.rpp): build.bat darf sie nie löschen,
