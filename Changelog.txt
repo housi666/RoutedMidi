@@ -8,7 +8,7 @@ v0.2.11.9 · Build 105 · 30.12.2026 18:03
 - neu: Quellenhinweis zur Logo-Schrift Hypik im Reiter Lizenzen (Regel P59)
 - besser: Tipp zum Support nennt die Rechtstexte
 - intern: Text in Rechtstexte.txt im Projektordner (UTF-8, wird eingebettet), Entwurf von Claude, von Housi zu pruefen (F18). Neue Datei Source\LegalWindow.h. Gebaut am 30.12.2026 18:23, ohne Fehler und Warnungen
-- intern: Veroeffentlichen-Skript veroeffentlichen.ps1 (Regel P60): prueft Git-Stand, Setup und Defender, legt das Release an, vergleicht die Pruefsumme und loescht erst danach alte Releases. Das neueste und das vorletzte bleiben, die Tags bleiben alle. Mit -Probelauf wird nur angezeigt. Getestet in einer Kopie ohne Zugriff auf GitHub-Releases, noch nicht mit einem echten Release
+- intern: Veroeffentlichen-Skript veroeffentlichen.ps1 (Regel P60): prueft Git-Stand, Setup und Defender, legt das Release an, vergleicht die Pruefsumme und loescht erst danach alte Releases. Das neueste und das vorletzte bleiben, die Tags bleiben alle. Mit -Probelauf wird nur angezeigt. Erster echter Einsatz: Release v0.2.11.9 am 30.12.2026, Pruefsumme stimmt, Release v0.2.11.6 geloescht (Freigabe Housi), Tag bleibt
 
 v0.2.11.8 · Build 104 · 30.12.2026 17:59
 - intern: README: Abschnitt Schriften mit dem Quellenhinweis zur Logo-Schrift Hypik (Regel P59). Im Programm folgt er mit dem Rechtstexte-Fenster
