@@ -83,6 +83,7 @@ ZUKUNFT
 [ ] LED-Feld: Farben und Bedeutung festlegen (grün aktiv, rot inaktiv, blau nicht belegt), Belegungsliste
 [ ] Display: Umschaltung auf Geräteeffekt oder handbeschrifteten Kanal
 [ ] GitHub-Actions-Workflow: läuft erst wieder nach Klärung der Abrechnung
+[ ] Infofenster beim Darueberschweben (Auftrag Housi 30.12.2026 ueber den Chat Plugins Allgemein, fuer alle Plugins): kleines Textfenster ueber Knoepfen und Funktionen, das erklaert, was sie tun. In den Einstellungen ein- und ausschaltbar
 [ ] Evtl. gemeinsame Mauszeiger (Hinweis Housi 30.12.2026 ueber den Chat Plugins Allgemein, ob und wann entscheidet Housi): ..\Cursors (hand_open, hand_closed, hand_point, crosshair, hitmarker als SVG), Vorbild ..\Shuttered\Source\CursorTheme.h (nur lesen), in JUCE noch nicht getestet. Haende: viewBox 0 0 32 32, Ausschnitt 7 6 20 20, bei 32 px Klickpunkt offen 14/18, geschlossen 15/19, zeigend 13/3. Fadenkreuz 27 x 27, Mitte. Hitmarker nur fuer die Klick-Animation. Bei uns heute: Windows-Zeigehand auf den Knoepfen (Source\DisplayStyle.h)
 [ ]
 [ ]
