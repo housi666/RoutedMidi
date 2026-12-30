@@ -1,2 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Batch-Dateien brauchen Windows-Zeilenenden, sonst zerlegt cmd.exe Zeilen falsch
+*.bat text eol=crlf

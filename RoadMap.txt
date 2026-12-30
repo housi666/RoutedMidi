@@ -40,7 +40,7 @@ WICHTIG
 [ ]
 
 MITTEL
-[~] Icon erstellen (Plugin/Standalone-App, Installer, Magenta-Akzent, Carbon-Stil): erstellt in v0.2.10.15, am 29.11.2026 (v0.2.11.3) ersetzt durch das RM in der Schrift Hypik (Vorlage Housi: Claude Plugins\Logos\RoutedMidi Schriftzug und Icon.svg), gleicher Aufbau (Carbon, Magenta, Leuchten, Glanz). Dateien: Logos\RoutedMidi-Icon.svg, RoutedMidi-Icon-1024.png, RoutedMidi.ico (16 bis 256). Eingebaut in App, Plugin und Installer in v0.2.11.6, fuer 16 bis 32 px eigene Fassung mit hoeherem RM (Logos\RoutedMidi-Icon-klein.svg). Offen: nach dem Build ansehen
+[~] Icon erstellen (Plugin/Standalone-App, Installer, Magenta-Akzent, Carbon-Stil): erstellt in v0.2.10.15, am 29.11.2026 (v0.2.11.3) ersetzt durch das RM in der Schrift Hypik (Vorlage Housi: Claude Plugins\Logos\RoutedMidi Schriftzug und Icon.svg), gleicher Aufbau (Carbon, Magenta, Leuchten, Glanz). Dateien: Logos\RoutedMidi-Icon.svg, RoutedMidi-Icon-1024.png, RoutedMidi.ico (16 bis 256). Eingebaut in App, Plugin und Installer in v0.2.11.6, fuer 16 bis 32 px eigene Fassung mit hoeherem RM (Logos\RoutedMidi-Icon-klein.svg). Gebaut mit Build 102. Offen: Housi schaut Icon und Logo im Programm an
 [ ]
 [ ]
 [ ]
