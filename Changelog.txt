@@ -3,6 +3,11 @@ Neueste Version zuerst. Zeiten = Schweizer Zeit
 
 ** PRE-ALPHA **
 
+v0.2.11.11 · Build 107 · 30.12.2026 18:46
+- fix: Standalone-App: geaenderte Einstellungen (Fenstergroesse, automatische Updates, Sperre, Geraet, Theme) gingen beim Beenden verloren, weil JUCE seine eigene Kopie der Datei zurueckschrieb. Sie werden jetzt ueber diese Kopie gespeichert. Das Plugin war nicht betroffen
+- intern: Testergebnis von Housi nachgefuehrt (v0.2.11.9): Update samt Abschlussfenster, LED-Knopf, Namensfeld, Titel und Rechtstexte-Fenster passen
+- intern: mit dem Compiler geprueft, noch nicht gebaut. Das neue Icon mit Regenbogenverlauf kommt nach Freigabe in dieselbe Version
+
 v0.2.11.10 · Build 106 · 30.12.2026 18:26
 - intern: build.bat legt alte Setups erst nach erfolgreichem Build in den Papierkorb, statt sie zu loeschen (Regel P60). Neue Datei alte-setups.ps1, auch von veroeffentlichen.ps1 verwendet. Ist der Papierkorb aus oder zu klein oder die Datei gesperrt, bleibt das alte Setup liegen und wird gemeldet
 - intern: Programm unveraendert gegenueber Build 105, darum nicht gebaut und kein Release

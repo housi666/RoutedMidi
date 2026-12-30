@@ -1,9 +1,27 @@
-// RoutedMidi v0.2.11.10 · Build 106 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.11 · Build 107 · 30.12.2026 · Pre-Alpha (Phase 1)
 #include "PluginEditor.h"
 #include "MidiModel.h"
 #include "Settings.h"
 #include "ChoiceWindow.h"
 #include "LedTicker.h"
+#include <juce_audio_utils/juce_audio_utils.h>
+
+#if JucePlugin_Build_Standalone
+ juce::AudioProcessor* JUCE_CALLTYPE createPluginFilter();   // wird im JUCE-Header gebraucht
+ #include <juce_audio_plugin_client/Standalone/juce_StandaloneFilterWindow.h>
+#endif
+
+// Einstellungsdatei der Standalone-App (nullptr im Plugin), siehe RoutedMidi::sharedSettings
+static juce::PropertiesFile* standaloneSettings()
+{
+   #if JucePlugin_Build_Standalone
+    if (auto* holder = juce::StandalonePluginHolder::getInstance())
+        if (auto* f = dynamic_cast<juce::PropertiesFile*> (holder->settings.get()))
+            if (f->getFile() == RoutedMidi::settingsOptions().getDefaultFile())
+                return f;
+   #endif
+    return nullptr;
+}
 
 // Produktakzent (Magenta), Basis-Theme Carbon
 static const juce::Colour carbonAccent (0xffff4fb3);
@@ -27,6 +45,7 @@ static juce::String middot()
 RoutedMidiEditor::RoutedMidiEditor (RoutedMidiProcessor& p)
     : AudioProcessorEditor (&p), processor (p)
 {
+    RoutedMidi::sharedSettings() = &standaloneSettings;
     setLookAndFeel (&carbonLnf);
 
     // Frei skalierbar: Breite und Hoehe getrennt, Mausrad zoomt beides

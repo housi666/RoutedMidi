@@ -1,4 +1,4 @@
-RoutedMidi v0.2.11.10 · Build 106 · 30.12.2026 · Pre-Alpha (Phase 1)
+RoutedMidi v0.2.11.11 · Build 107 · 30.12.2026 · Pre-Alpha (Phase 1)
 Titel RoutedMidi-Titel.svg und Icon RoutedMidi-Icon.svg (dazu RoutedMidi-Icon-1024.png und RoutedMidi.ico): Buchstaben der Schrift
 "Hypik" von Matt Cole Wilson (https://mattcolewilson.com), nur Umrisse, die Schriftdatei liegt nicht im Projekt und wird nicht mitgeliefert.
 Lizenz laut Readme (Hypik-Lizenz.txt): frei fuer private und kommerzielle Nutzung. Verboten ist nur, die Schriftdatei gegen Geld weiterzugeben.

@@ -1,4 +1,4 @@
-﻿; RoutedMidi v0.2.11.10 · Build 106 · 2026-12-30
+﻿; RoutedMidi v0.2.11.11 · Build 107 · 2026-12-30
 ; Installer fuer RoutedMidi (Inno Setup 6 oder 7)
 ; Aufbau wie Housi-Shuttered. Updates: gleiche AppId -> neue Version ersetzt die alte
 ; (Installer einfach neu starten, Einstellungen bleiben erhalten).

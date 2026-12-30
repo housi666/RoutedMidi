@@ -1,4 +1,4 @@
-﻿# RoutedMidi v0.2.11.10 · Build 106 · 2026-12-30 · Veröffentlichen-Skript (Regel P60)
+﻿# RoutedMidi v0.2.11.11 · Build 107 · 2026-12-30 · Veröffentlichen-Skript (Regel P60)
 # Legt das GitHub-Release zum Setup in "fertig" an und räumt danach alte Releases auf:
 # Das neueste und das vorletzte Release bleiben, ältere werden gelöscht, die Tags bleiben alle.
 #

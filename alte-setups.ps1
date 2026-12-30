@@ -1,4 +1,4 @@
-﻿# RoutedMidi v0.2.11.10 · Build 106 · 2026-12-30 · Alte Setups in den Papierkorb (Regel P60)
+﻿# RoutedMidi v0.2.11.11 · Build 107 · 2026-12-30 · Alte Setups in den Papierkorb (Regel P60)
 # Legt RoutedMidi-Setup-*.exe aus "fertig" in den Papierkorb, sonst nichts (keine .rpp, keine Unterordner).
 # Aufgerufen von build.bat und veroeffentlichen.ps1. Geht es nicht, bleibt die Datei liegen und wird gemeldet.
 # Es wird nie endgültig gelöscht. Code 0 = alles erledigt, 1 = etwas blieb liegen.

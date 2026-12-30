@@ -1,4 +1,4 @@
-RoutedMidi v0.2.11.10 · Build 106 · 2026-12-30 · Rechtstexte im Programm (UTF-8, wird beim Build eingebettet)
+RoutedMidi v0.2.11.11 · Build 107 · 2026-12-30 · Rechtstexte im Programm (UTF-8, wird beim Build eingebettet)
 // ENTWURF von Claude, kein Rechtsrat. Housi prüft den Inhalt.
 // Aufbau: "# " = Reiter (Reihenfolge fest: Nutzungsbedingungen, Datenschutz, Lizenzen), "## " = Abschnitt.
 // Zeilen mit // erscheinen nicht im Programm. Nach einer Änderung neu bauen.

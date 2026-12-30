@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.10 · Build 106 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.11 · Build 107 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Einstellungen (Datei im Benutzerprofil). Automatische Updates sind standardmaessig AUS.
 #pragma once
 
@@ -18,6 +18,35 @@ namespace RoutedMidi
         return o;
     }
 
+    // Die Standalone-App von JUCE haelt eine eigene Kopie derselben Datei im Speicher und schreibt sie beim Beenden zurueck.
+    // Darum muss dort ueber diese Kopie gespeichert werden, sonst gehen Aenderungen verloren (bis v0.2.11.10).
+    // PluginEditor.cpp traegt die Funktion ein. Im Plugin liefert sie nullptr.
+    using SharedSettings = juce::PropertiesFile* (*)();
+    inline SharedSettings& sharedSettings()
+    {
+        static SharedSettings f = nullptr;
+        return f;
+    }
+
+    // Einstellungen aendern und sofort speichern (immer hierueber, nie direkt in eine eigene PropertiesFile)
+    template <typename Change>
+    void writeSettings (Change&& change)
+    {
+        if (auto get = sharedSettings())
+        {
+            if (auto* shared = get())
+            {
+                change (*shared);
+                shared->saveIfNeeded();
+                return;
+            }
+        }
+
+        juce::PropertiesFile p (settingsOptions());
+        change (p);
+        p.saveIfNeeded();
+    }
+
     inline bool autoUpdateEnabled()
     {
         juce::PropertiesFile p (settingsOptions());
@@ -26,9 +55,7 @@ namespace RoutedMidi
 
     inline void setAutoUpdateEnabled (bool enabled)
     {
-        juce::PropertiesFile p (settingsOptions());
-        p.setValue ("autoUpdate", enabled);
-        p.saveIfNeeded();
+        writeSettings ([&] (juce::PropertiesFile& p) { p.setValue ("autoUpdate", enabled); });
     }
 
     // Geraet und Theme (Auswahl ueber ChoiceWindow.h). Im Moment gibt es nur das Geraet H&B DNAfx GiT Pro mit dem Theme CARBON DNA.
@@ -70,17 +97,13 @@ namespace RoutedMidi
     inline void setSelectedDevice (const juce::String& name)
     {
         deviceCache() = name;
-        juce::PropertiesFile p (settingsOptions());
-        p.setValue ("device", name);
-        p.saveIfNeeded();
+        writeSettings ([&] (juce::PropertiesFile& p) { p.setValue ("device", name); });
     }
 
     inline void setSelectedTheme (const juce::String& name)
     {
         themeCache() = name;
-        juce::PropertiesFile p (settingsOptions());
-        p.setValue ("theme", name);
-        p.saveIfNeeded();
+        writeSettings ([&] (juce::PropertiesFile& p) { p.setValue ("theme", name); });
     }
 
     // Sperre der LED-Anzeige (Klicks auf die LEDs werden ignoriert)
@@ -92,9 +115,7 @@ namespace RoutedMidi
 
     inline void setDisplayLocked (bool locked)
     {
-        juce::PropertiesFile p (settingsOptions());
-        p.setValue ("displayLocked", locked);
-        p.saveIfNeeded();
+        writeSettings ([&] (juce::PropertiesFile& p) { p.setValue ("displayLocked", locked); });
     }
 
     // Fenstergroesse des Plugins (Mausrad-Zoom, Ziehen an der Ecke), bleibt ueber Neustarts erhalten
@@ -107,9 +128,10 @@ namespace RoutedMidi
 
     inline void setSavedWindowSize (int w, int h)
     {
-        juce::PropertiesFile p (settingsOptions());
-        p.setValue ("windowW", w);
-        p.setValue ("windowH", h);
-        p.saveIfNeeded();
+        writeSettings ([&] (juce::PropertiesFile& p)
+        {
+            p.setValue ("windowW", w);
+            p.setValue ("windowH", h);
+        });
     }
 }

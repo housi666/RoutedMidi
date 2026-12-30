@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.10 · Build 106 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.11 · Build 107 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Support-Knopf (Display) und Fenster "Support & Social Media" nach Regelwerk (Vorbild StageMate):
 // kurzer Text, Links zu Instagram und TikTok (housi_666), darunter Nutzungsbedingungen und Datenschutz.
 // Diese beiden Knoepfe oeffnen das Fenster Rechtstexte (LegalWindow.h). Schliessen mit dem Kreuz oder Esc.
