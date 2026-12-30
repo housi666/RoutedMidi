@@ -1,7 +1,7 @@
-// RoutedMidi v0.2.11.8 · Build 104 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.9 · Build 105 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Support-Knopf (Display) und Fenster "Support & Social Media" nach Regelwerk (Vorbild StageMate):
 // kurzer Text, Links zu Instagram und TikTok (housi_666), darunter Nutzungsbedingungen und Datenschutz.
-// Schliessen mit dem Kreuz oder Esc. Die Rechtstexte-Fenster folgen spaeter (siehe RoadMap.txt).
+// Diese beiden Knoepfe oeffnen das Fenster Rechtstexte (LegalWindow.h). Schliessen mit dem Kreuz oder Esc.
 #pragma once
 
 #include "Umlaut.h"
@@ -9,6 +9,7 @@
 #include <juce_gui_basics/juce_gui_basics.h>
 #include "CarbonLookAndFeel.h"
 #include "DisplayStyle.h"
+#include "LegalWindow.h"
 
 namespace RoutedMidi
 {
@@ -41,11 +42,8 @@ namespace RoutedMidi
             instagram.onClick = [] { juce::URL ("https://www.instagram.com/housi_666/").launchInDefaultBrowser(); };
             tiktok.onClick    = [] { juce::URL ("https://www.tiktok.com/@housi_666").launchInDefaultBrowser(); };
 
-            // Rechtstexte folgen spaeter, bis dahin gesperrt
-            terms.setEnabled (false);
-            privacy.setEnabled (false);
-            terms.setTooltip (RoutedMidi::de ("Folgt in einer sp\xc3\xa4teren Version"));
-            privacy.setTooltip (RoutedMidi::de ("Folgt in einer sp\xc3\xa4teren Version"));
+            terms.onClick   = [] { openLegalWindow (LegalTab::terms); };
+            privacy.onClick = [] { openLegalWindow (LegalTab::privacy); };
 
             for (auto* c : std::initializer_list<juce::Component*> { &title, &text, &instagram, &tiktok, &terms, &privacy })
                 addAndMakeVisible (c);

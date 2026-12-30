@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.8 · Build 104 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.9 · Build 105 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Presets: Namen fuer die Preset-Plaetze des Geraets (Bank + LED, z. B. 7B). Ein Eintrag = Platz + Name.
 // Ohne Eintrag heisst ein Platz "unbenannt". Fenster zur Wahl und Verwaltung: Klick auf die Hauptflaeche waehlt
 // den Platz (magenta umrandet), kleine Display-Knoepfe duplizieren oder loeschen den Eintrag.

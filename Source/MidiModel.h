@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.8 · Build 104 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.9 · Build 105 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Core: MIDI-Zuordnung des DNAfx GiT Pro. Quelle: Handbuch Seiten 53–62 (MidiMap_DNA.pdf).
 // Keine Gerätedaten, die nicht im Handbuch stehen (SysEx und Parameter sind offen, F9/F10).
 #pragma once

@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.8 · Build 104 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.9 · Build 105 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Gluehbirnen-Knopf und Tipps-Fenster (Vorlage nach Regelwerk, Vorbild StageMate): Titel "Tipps", Hinweis auf Claude (KI),
 // Knopf "Tutorial" (gesperrt bis zur Prerelease-Phase), "Alle aufklappen"/"Alle zuklappen",
 // zuerst die Kategorie "Diese Seite: RoutedMidi" (aufgeklappt), zuletzt "Allgemein" (zugeklappt).
@@ -97,7 +97,7 @@ namespace RoutedMidi
                 { "Phase: Pre-Alpha",
                   RoutedMidi::de ("RoutedMidi ist in der Pre-Alpha-Phase. Funktionen k\xc3\xb6nnen sich \xc3\xa4ndern oder noch fehlen.") },
                 { "Support",
-                  RoutedMidi::de ("Der Knopf Support oben rechts \xc3\xb6" "ffnet ein Fenster mit den Links zu Instagram und TikTok (housi_666). Das ist der Support-Kontakt f\xc3\xbcr Fragen, Probleme und Ideen.") }
+                  RoutedMidi::de ("Der Knopf Support oben rechts \xc3\xb6" "ffnet ein Fenster mit den Links zu Instagram und TikTok (housi_666). Das ist der Support-Kontakt f\xc3\xbcr Fragen, Probleme und Ideen. Dort findest du auch die Rechtstexte: Nutzungsbedingungen, Datenschutz und Lizenzen.") }
             };
             cats.push_back (general);
         }

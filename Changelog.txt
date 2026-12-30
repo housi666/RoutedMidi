@@ -3,6 +3,12 @@ Neueste Version zuerst. Zeiten = Schweizer Zeit
 
 ** PRE-ALPHA **
 
+v0.2.11.9 · Build 105 · 30.12.2026 18:03
+- neu: Fenster Rechtstexte mit den Reitern Nutzungsbedingungen, Datenschutz und Lizenzen. Die beiden bisher gesperrten Knoepfe im Support-Fenster oeffnen es am passenden Reiter
+- neu: Quellenhinweis zur Logo-Schrift Hypik im Reiter Lizenzen (Regel P59)
+- besser: Tipp zum Support nennt die Rechtstexte
+- intern: Text in Rechtstexte.txt im Projektordner (UTF-8, wird eingebettet), Entwurf von Claude, von Housi zu pruefen (F18). Neue Datei Source\LegalWindow.h. Mit dem Compiler geprueft, noch nicht gebaut
+
 v0.2.11.8 · Build 104 · 30.12.2026 17:59
 - intern: README: Abschnitt Schriften mit dem Quellenhinweis zur Logo-Schrift Hypik (Regel P59). Im Programm folgt er mit dem Rechtstexte-Fenster
 - intern: CLAUDE.md: gemeinsame Regeln stehen im Repo Claude-Rules, Releases macht Claude nach Rueckfrage bei Housi
