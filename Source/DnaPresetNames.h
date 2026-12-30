@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Preset-Namen des DNAfx GiT Pro: werden aus den .hb-Dateien im Ordner der DNAfx-Software gelesen (nur lesen, nie schreiben).
 // Dateiname = Nummer 01-64 + Buchstabe A-D + Name, z. B. "64D CALI NO RV.hb". Das passt zur Anzeige der Plaetze (z. B. 64D).
 #pragma once
@@ -40,9 +40,6 @@ namespace RoutedMidi
             const auto it = names.find (key);
             return it != names.end() ? it->second : juce::String();
         }
-
-        bool folderFound() const { return found; }
-        int  count() const       { return (int) names.size(); }
 
         // Hoechstens alle 10 Sekunden neu einlesen (der Ordner kann sich durch die DNAfx-Software aendern)
         void refreshIfStale()

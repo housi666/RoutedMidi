@@ -1,5 +1,5 @@
-RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 17:13 · Phase 1 (Pre-Alpha)
-RoadMap · Stand: 30.12.2026 (v0.2.11.6) · kurz und knapp
+RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 17:32 · Phase 1 (Pre-Alpha)
+RoadMap · Stand: 30.12.2026 (v0.2.11.7) · kurz und knapp
 Zeiten = Schweizer Zeit · Aufwand = Richtwert · Umsetzung erst nach Freigabe durch Housi
 
 Aufbau wie Housi-Shuttered (VST3 und Standalone, Windows, Reaper, GitHub).
@@ -11,7 +11,7 @@ FAHRPLAN
 --------
 [x] Phase 0  Machbarkeit und Projektgerüst (aktuell, 1–2 Tage)
 [ ] Phase 1  Core und VST3-Grundgerüst, MIDI-Ausgabe, Test in Reaper (1–2 Wochen)
-             → PAUSE seit 28.11.2026, bis Housi die Kabel hat (danach zuerst Reaper-Test mit dem DNAfx). Stand Build 102 (Oberflaeche mit Displays, Presets, Tuner, Preset-Namen aus dem DNAfx-Ordner, LED-Lauftext). Installer und Update-Button vorhanden. Reaper-Test (21.11.2026): MIDI-Eingaben kommen in Reaper an (Spur scharf, Play) und die MIDI-Aufnahme klappt. Offen: Test mit dem echten DNAfx (Kabel fehlen). CI-Workflow angelegt, wartet auf GitHub-Abrechnung
+             → PAUSE seit 28.11.2026, bis Housi die Kabel hat (danach zuerst Reaper-Test mit dem DNAfx). Stand Build 103 (Oberflaeche mit Displays, Presets, Tuner, Preset-Namen aus dem DNAfx-Ordner, LED-Lauftext). Installer und Update-Button vorhanden. Reaper-Test (21.11.2026): MIDI-Eingaben kommen in Reaper an (Spur scharf, Play) und die MIDI-Aufnahme klappt. Offen: Test mit dem echten DNAfx (Kabel fehlen). CI-Workflow angelegt, wartet auf GitHub-Abrechnung
              → MIDI-Weg, Reihenfolge (21.11.2026): 1. Das Plugin muss in der DAW (Reaper) funktionieren. 2. Dann DAW an Plugin (MIDI von der Spur ins Plugin). 3. Von der DAW zum DNAfx laeuft der Weg einfach ueber Reaper und das Interface, dafuer braucht RoutedMidi keine Funktion. Kabel (DNAfx, StudioLive) dienen spaeter nur zur Ueberpruefung. Pruefablauf: Reaper-Test.md
 [ ] Phase 2  Piano Roll Grundfunktion (2–4 Wochen)
 [ ] Phase 3  Geräteprofil DNAfx Git Pro: Presets und CCs (1–2 Wochen)
@@ -106,7 +106,7 @@ OFFEN (zu klären, später)
 [x] F15  Git vor dem ersten Hochladen bereinigen (C, Ordnerpruefung 29.11.2026). Erledigt 29.11.2026 mit Variante A (Entscheid Housi): neuer erster Commit nur mit den Projektdateien, alter Commit entfernt. Vorher: Der erste Commit (28.11.2026 14:16) enthaelt 680 Dateien, die nicht ins Repo gehoeren: build\ (ca. 1 GB, darin RoutedMidi_SharedCode.lib mit 231 MB, GitHub lehnt Dateien ueber 100 MB ab), .rpp\ (918 MB, Reaper-Projekte und Audio von Housi, privat, Samples mit fremden Lizenzen), fertig\ und installer\Output\. Die .gitignore steht seit v0.2.11.1. Entscheid Housi: (A) neuer erster Commit, nur mit den 52 Projektdateien (sauber, .git wird klein) oder (B) Dateien mit git rm --cached aus dem Index nehmen und neu committen (alte Dateien bleiben im ersten Commit, der Upload scheitert weiter an der 231-MB-Datei). Empfehlung (C): A, solange noch nichts hochgeladen ist
 [x] F16  GitHub-Workflow lag in .github\workflow\, GitHub liest nur .github\workflows\ (mit s). Erledigt 29.11.2026: Ordner umbenannt (Freigabe Housi). Der Workflow laeuft trotzdem erst nach Klaerung der Abrechnung
 [~] F17  Von Hand loeschen (Claude loescht nicht, C, Ordnerpruefung 29.11.2026). Stand 29.11.2026 11:48: von Housi entfernt sind die Logo-Entwuerfe, Shuttered-Titel.svg, Cinzel (..\Fonts), Backups\ und installer\Output\
-         - Noch da: Zwischenordner Releases\ (Release-Notes 0.1.0, Inhalt steht im Changelog)
+         - Zwischenordner Releases\ (Release-Notes 0.1.0) liegt seit 30.12.2026 im Papierkorb (Auftrag Housi, v0.2.11.7)
          - fertig\Plugin Test.rpp fehlt seit 28.11.2026. Vor dem Entfernen des alten Commits gesichert als fertig\Backups\Plugin Test-aus-Git-2026-11-28.rpp-bak (zum Wiederherstellen in Plugin Test.rpp umbenennen; nicht noetig, falls das Projekt absichtlich nach .rpp\ROUTED MIDI DNA TEST.rpp verschoben wurde)
 
 
@@ -182,4 +182,5 @@ Klein
 - [x] Projektgerüst angelegt, Dateien auf dem Desktop (17.11.2026)
 - [x] RoutedMidi-Hauptakzent: Magenta (19.11.2026)
 - [x] Housi-Logo klein unten rechts (v0.2.10.0): Logos\Housi-Logo-Weiss.svg ist eingebettet, die schwarze Fassung liegt als Reserve im Ordner Logos (fuer ein spaeteres helles Theme) (22.11.2026)
-- [x] Neues Housi-Logo im Knopf unten rechts (v0.2.11.6): Logos\Housi-Logo-Neu-Weiss.svg, Vorlage Drummed\Housi Logo.svg (Housi). Housi-Logo-Weiss.svg und Housi-Logo-Schwarz.svg (alte Fassung) werden nicht mehr gebraucht, loeschen kann Housi (30.12.2026)
+- [x] Unbenutzten Code entfernt wie in Shuttered und Drummed (v0.2.11.7, 8 Stellen), Projektordner aufgeraeumt. Beim naechsten Build pruefen: LED-Klick sendet Note On und Note Off (30.12.2026)
+- [x] Neues Housi-Logo im Knopf unten rechts (v0.2.11.6): Logos\Housi-Logo-Neu-Weiss.svg, Vorlage Drummed\Housi Logo.svg (Housi). Alte Fassung (Housi-Logo-Weiss.svg, Housi-Logo-Schwarz.svg) am 30.12.2026 in den Papierkorb (Auftrag Housi)

@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Texte mit Umlauten (ä ö ü Ä Ö Ü): UTF-8 als Escape schreiben und mit de() einpacken, z. B. de ("GER\xc3\x84T").
 // So sind die Texte unabhängig vom Zeichensatz der Quelldatei und des Compilers.
 // Hinter einem Escape darf kein Hex-Zeichen (0-9, A-F) folgen, sonst die Literale trennen: "\xc3\x9c" "BERSICHT".

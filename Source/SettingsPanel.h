@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Zahnrad-Knopf (kleines Display) und Einstellungsfenster: Update-Einstellungen (Geraet und Theme: eigene Fenster). Alle Knoepfe sind Displays.
 #pragma once
 

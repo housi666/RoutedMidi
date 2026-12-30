@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Gemeinsamer Display-Stil: dunkel leuchtendes Glas, schraeges Glanzband, Kohlefaser-Gewebe,
 // DisplayButton (Knopf als animiertes Display) und CarbonButton (Kohlefaser-Knopf fuer das Theme-Menue).
 #pragma once
@@ -151,7 +151,6 @@ namespace RoutedMidi
 
         ~DisplayButton() override { stopTimer(); }
 
-        void setGlow (juce::Colour c) { glow = c; repaint(); }
         void setIcon (IconFn f) { icon = std::move (f); }
         void setKeepCase (bool k) { keepCase = k; repaint(); }   // Text nicht in Grossbuchstaben wandeln
         void setMarked (bool m) { if (marked != m) { marked = m; repaint(); } }   // gewaehlt: magenta umrandet

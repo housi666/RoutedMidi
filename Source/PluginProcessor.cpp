@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 · Pre-Alpha (Phase 1)
 #include "PluginProcessor.h"
 #include "PluginEditor.h"
 #include "MidiModel.h"
@@ -40,19 +40,6 @@ void RoutedMidiProcessor::processBlock (juce::AudioBuffer<float>& buffer, juce::
 
             pending.clear();
         }
-
-        if (lock.isLocked() && armed)
-        {
-            // Noch laufende Note zuerst beenden, dann die neue Ausloesenote zeitlich einplanen
-            if (offActive)
-                midi.addEvent (juce::MidiMessage::noteOff (offChannel, offNote), 0);
-
-            armed = false;
-            offActive = true;
-            offChannel = armedChannel;
-            offNote = armedNote;
-            offRemaining = juce::jmax (1, (int) (0.1 * sampleRate));
-        }
     }
 
     // Gehaltene Note: Freigabe uebernehmen und Note Off zum richtigen Zeitpunkt ausgeben
@@ -83,21 +70,6 @@ void RoutedMidiProcessor::processBlock (juce::AudioBuffer<float>& buffer, juce::
         }
     }
 
-    // Note Off der Ausloesenote nach ca. 100 ms
-    if (offActive)
-    {
-        const int n = buffer.getNumSamples();
-        if (offRemaining < n)
-        {
-            midi.addEvent (juce::MidiMessage::noteOff (offChannel, offNote), juce::jmax (0, offRemaining));
-            offActive = false;
-        }
-        else
-        {
-            offRemaining -= n;
-        }
-    }
-
     // SCHREIBEN/SENDEN: der gesamte Ausgang (durchgereichte plus selbst erzeugte Nachrichten)
     for (const auto event : midi)
         record (midiOut, event.getMessage());
@@ -112,18 +84,6 @@ void RoutedMidiProcessor::record (MidiActivity& a, const juce::MidiMessage& m)
                               |  (juce::uint32) (n > 2 ? d[2] : 0);
     a.last.store (packed);
     a.count.fetch_add (1);
-}
-
-void RoutedMidiProcessor::queueNote (int ch, int note, int velocity)
-{
-    const juce::SpinLock::ScopedLockType lock (queueLock);
-
-    ch = juce::jlimit (1, 16, ch);
-    note = juce::jlimit (0, 127, note);
-    pending.addEvent (juce::MidiMessage::noteOn (ch, note, (juce::uint8) juce::jlimit (1, 127, velocity)), 0);
-    armed = true;
-    armedChannel = ch;
-    armedNote = note;
 }
 
 void RoutedMidiProcessor::holdNoteOn (int ch, int note, int velocity)

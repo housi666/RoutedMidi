@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Platzhalter-Oberfläche. Das Design wird später besprochen (F13, Designkonzept.md).
 #pragma once
 
@@ -84,7 +84,6 @@ private:
     juce::ComponentBoundsConstrainer constrainer;
 
     std::array<juce::int64, 256> litUntil {};   // Index = Bank * 128 + LED; leuchtet gruen bis zu diesem Zeitpunkt (ms)
-    bool anyLitBefore = false;
     juce::Label versionLabel;
     juce::uint32 lastInCount = 0, lastOutCount = 0;
     // Anzeige MIDI IN / OUT: je drei Displays (Info, Note, Kanal und Velocity)
@@ -101,7 +100,6 @@ private:
     bool inActive = false, outActive = false;               // Note ist gerade an
     juce::int64 inHoldUntil = 0, outHoldUntil = 0;           // Anzeige haelt kurz nach dem Ende
     bool hostPlaying = false, hostRecording = false;
-    static juce::String describe (juce::uint32 packed);
     RoutedMidi::GearButton gearButton;
     RoutedMidi::BulbButton bulbButton;
     RoutedMidi::SupportButton supportButton;

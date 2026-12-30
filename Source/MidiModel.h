@@ -1,4 +1,4 @@
-// RoutedMidi v0.1.0 · Build 9 · 17.11.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Core: MIDI-Zuordnung des DNAfx GiT Pro. Quelle: Handbuch Seiten 53–62 (MidiMap_DNA.pdf).
 // Keine Gerätedaten, die nicht im Handbuch stehen (SysEx und Parameter sind offen, F9/F10).
 #pragma once
@@ -9,8 +9,6 @@ namespace RoutedMidi
 {
     namespace Device
     {
-        constexpr int numBanks          = 2;    // Bank 0 = Presets 1A–32D, Bank 1 = 33A–64D
-        constexpr int numPrograms       = 128;  // PC 0–127
         constexpr int presetsPerNumber  = 4;    // A bis D
 
         constexpr int ccBankSelect      = 0;    // MIDI Bank, Wert 0 oder 1

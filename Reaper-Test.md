@@ -1,4 +1,4 @@
-# RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 · Pruefablauf in Reaper (MIDI lesen und senden)
+# RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 · Pruefablauf in Reaper (MIDI lesen und senden)
 
 Vorbereitung: Plugin installiert, in Reaper unter Einstellungen > Plug-ins > VST neu gesucht ("neue/geaenderte Plugins suchen").
 

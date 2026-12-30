@@ -1,4 +1,4 @@
-RoutedMidi v0.2.11.6 · Build 102 · 2026-12-30 · CLAUDE.md
+RoutedMidi v0.2.11.7 · Build 103 · 2026-12-30 · CLAUDE.md
 
 # RoutedMidi
 
@@ -6,7 +6,7 @@ MIDI-Plugin (VST3 + Standalone, Windows, Reaper) zur Steuerung von Gitarren-Effe
 Repo: github.com/housi666/RoutedMidi. Gemeinsame Regeln: ..\CLAUDE.md
 
 ## Stand
-- Pre-Alpha (Phase 1), aktuell v0.2.11.6 · Build 102. Pause seit 28.11.2026, bis die Kabel da sind; danach zuerst der Reaper-Test mit dem DNAfx.
+- Pre-Alpha (Phase 1), aktuell v0.2.11.7 · Build 103. Pause seit 28.11.2026, bis die Kabel da sind; danach zuerst der Reaper-Test mit dem DNAfx.
 - Fahrplan, offene Punkte und Ideen stehen in RoadMap.txt: zuerst lesen. Details zu jeder Version in Changelog.txt.
 - In Reaper getestet: MIDI kommt im Plugin an, Aufnahme klappt. Test mit dem echten DNAfx steht noch aus.
 

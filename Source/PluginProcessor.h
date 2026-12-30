@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 · Pre-Alpha (Phase 1)
 #pragma once
 
 #include <juce_audio_processors/juce_audio_processors.h>
@@ -37,9 +37,6 @@ public:
     // Vom Editor aufgerufen: Nachrichten werden beim nächsten Audio-Block ausgegeben (Thread-sicher)
     void queueMessages (const juce::MidiBuffer& messages);
 
-    // Ausloesenote: Note On sofort, Note Off nach ca. 100 ms (Kanal 1-16, Note 0-127)
-    void queueNote (int ch, int note, int velocity = 100);
-
     // Gehaltene Note (LED gedrueckt): Note On beim Druecken, Note Off erst beim Loslassen (mindestens ca. 30 ms)
     void holdNoteOn (int ch, int note, int velocity = 100);
     void holdNoteOff();
@@ -65,10 +62,6 @@ public:
 
 private:
     double sampleRate = 44100.0;
-    bool   armed = false;                  // unter queueLock
-    int    armedChannel = 1, armedNote = 60;
-    bool   offActive = false;              // nur Audio-Thread
-    int    offRemaining = 0, offChannel = 1, offNote = 60;
 
     // Gehaltene Note
     bool   heldActive = false;             // unter queueLock

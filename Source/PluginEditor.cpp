@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.7 · Build 103 · 30.12.2026 · Pre-Alpha (Phase 1)
 #include "PluginEditor.h"
 #include "MidiModel.h"
 #include "Settings.h"
@@ -980,12 +980,6 @@ void RoutedMidiEditor::timerCallback()
     repaint (scaled (topBounds.expanded (6)));
     repaint (scaled (infoBoundsA.expanded (6)));
     repaint (scaled (infoBoundsB.expanded (6)));
-}
-
-juce::String RoutedMidiEditor::describe (juce::uint32 v)
-{
-    return juce::MidiMessage ((int) ((v >> 16) & 0xff), (int) ((v >> 8) & 0xff), (int) (v & 0xff))
-        .getDescription();
 }
 
 void RoutedMidiEditor::showUpdateResult (const RoutedMidi::UpdateInfo& info)
