@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.9 · Build 105 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.10 · Build 106 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Fenster "Rechtstexte" mit den Reitern Nutzungsbedingungen, Datenschutz und Lizenzen (Vorbild Drummed).
 // Der Inhalt steht in Rechtstexte.txt (Projektordner, UTF-8) und wird beim Build eingebettet.
 // Schliessen mit dem Kreuz oder Esc.

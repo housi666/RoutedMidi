@@ -1,5 +1,5 @@
 @echo off
-rem RoutedMidi v0.2.11.9 · Build 105 · 30.12.2026 · Pre-Alpha (Phase 1)
+rem RoutedMidi v0.2.11.10 · Build 106 · 30.12.2026 · Pre-Alpha (Phase 1)
 rem Aufbau wie build.bat von Housi-Shuttered. Installer (Inno Setup) wird erstellt, wenn Inno Setup installiert ist.
 setlocal
 cd /d "%~dp0"
@@ -71,12 +71,11 @@ echo Schritt 3/3: Dateien in "fertig" sammeln...
 
 set "OUT=build\RoutedMidi_artefacts\Release"
 rem Der Ordner "fertig" wird NICHT komplett geleert. Geloescht werden nur die alten Build-Ergebnisse
-rem (altes Plugin, alte App, alte Setup-Dateien); sie werden durch die neuen ersetzt.
+rem (altes Plugin, alte App); sie werden durch die neuen ersetzt. Alte Setups kommen weiter unten in den Papierkorb.
 rem Alle anderen Dateien darin bleiben erhalten, vor allem die .rpp-Projektdatei fuer Reaper (und der Ordner Media).
 if not exist fertig mkdir fertig
 if exist "fertig\RoutedMidi.vst3" rmdir /s /q "fertig\RoutedMidi.vst3"
 if exist "fertig\RoutedMidi.exe" del /f /q "fertig\RoutedMidi.exe"
-if exist "fertig\RoutedMidi-Setup-*.exe" del /f /q "fertig\RoutedMidi-Setup-*.exe"
 xcopy /e /i /y /q "%OUT%\VST3\RoutedMidi.vst3" "fertig\RoutedMidi.vst3" >nul
 copy /y "%OUT%\Standalone\RoutedMidi.exe" "fertig\" >nul
 if errorlevel 1 goto fehler
@@ -93,7 +92,13 @@ echo Installer wird erstellt...
 if exist installer\Output rmdir /s /q installer\Output
 "%ISCC%" /Q "/DAppVersion=%VER%" "/DAppBuild=%BLD%" installer\RoutedMidi.iss
 if errorlevel 1 goto installerfehler
-copy /y "installer\Output\*.exe" "fertig\" >nul
+rem --- Erst jetzt, nach erfolgreichem Build: alte Setups in den Papierkorb (P60), nie endgueltig loeschen ---
+set "SETUP=RoutedMidi-Setup-v%VER%-Build%BLD%.exe"
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0alte-setups.ps1"
+if not "%errorlevel%"=="0" echo Hinweis: Nicht alle alten Setups sind im Papierkorb. Bitte im Ordner "fertig" nachsehen.
+if exist "fertig\%SETUP%" goto setupbelegt
+copy /y "installer\Output\%SETUP%" "fertig\" >nul
+if errorlevel 1 goto installerfehler
 goto ende
 
 :keininstaller
@@ -104,6 +109,12 @@ goto ende
 :installerfehler
 echo.
 echo Hinweis: Installer konnte nicht erstellt werden. App und Plugin sind trotzdem fertig.
+goto ende
+
+:setupbelegt
+echo.
+echo Hinweis: Das alte %SETUP% liegt noch in "fertig" und wurde nicht ueberschrieben.
+echo Das neue Setup liegt in installer\Output.
 goto ende
 
 :ende

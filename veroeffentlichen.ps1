@@ -1,4 +1,4 @@
-﻿# RoutedMidi v0.2.11.9 · Build 105 · 2026-12-30 · Veröffentlichen-Skript (Regel P60)
+﻿# RoutedMidi v0.2.11.10 · Build 106 · 2026-12-30 · Veröffentlichen-Skript (Regel P60)
 # Legt das GitHub-Release zum Setup in "fertig" an und räumt danach alte Releases auf:
 # Das neueste und das vorletzte Release bleiben, ältere werden gelöscht, die Tags bleiben alle.
 #
@@ -157,11 +157,7 @@ try {
     Write-Host "Tags unverändert: $($tagsNachher.Count)"
 
     # Lokal bleibt nur die neueste Version: ältere Setups in den Papierkorb (nur RoutedMidi-Setup-*.exe)
-    Add-Type -AssemblyName Microsoft.VisualBasic
-    foreach ($s in $setups | Where-Object { $_.Name -ne $setupName }) {
-        [Microsoft.VisualBasic.FileIO.FileSystem]::DeleteFile($s.FullName, 'OnlyErrorDialogs', 'SendToRecycleBin')
-        Write-Host "In den Papierkorb: $($s.Name)"
-    }
+    & "$PSScriptRoot\alte-setups.ps1" -Behalten $setupName
     Write-Host 'FERTIG' -ForegroundColor Green
 }
 catch {

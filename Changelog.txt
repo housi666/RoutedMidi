@@ -3,6 +3,10 @@ Neueste Version zuerst. Zeiten = Schweizer Zeit
 
 ** PRE-ALPHA **
 
+v0.2.11.10 · Build 106 · 30.12.2026 18:26
+- intern: build.bat legt alte Setups erst nach erfolgreichem Build in den Papierkorb, statt sie zu loeschen (Regel P60). Neue Datei alte-setups.ps1, auch von veroeffentlichen.ps1 verwendet. Ist der Papierkorb aus oder zu klein oder die Datei gesperrt, bleibt das alte Setup liegen und wird gemeldet
+- intern: Programm unveraendert gegenueber Build 105, darum nicht gebaut und kein Release
+
 v0.2.11.9 · Build 105 · 30.12.2026 18:03
 - neu: Fenster Rechtstexte mit den Reitern Nutzungsbedingungen, Datenschutz und Lizenzen. Die beiden bisher gesperrten Knoepfe im Support-Fenster oeffnen es am passenden Reiter
 - neu: Quellenhinweis zur Logo-Schrift Hypik im Reiter Lizenzen (Regel P59)
