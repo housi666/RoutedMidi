@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.2 · Build 98 · 29.11.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.5 · Build 101 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Download-Fenster mit Ladebalken und Prozentzahl. Nur auf Knopfdruck, Pruefsumme (SHA-256) wird geprueft.
 // Die Installation startet erst nach einem weiteren Klick auf "Installieren".
 #pragma once

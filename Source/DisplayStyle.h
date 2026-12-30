@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.2 · Build 98 · 29.11.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.5 · Build 101 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Gemeinsamer Display-Stil: dunkel leuchtendes Glas, schraeges Glanzband, Kohlefaser-Gewebe,
 // DisplayButton (Knopf als animiertes Display) und CarbonButton (Kohlefaser-Knopf fuer das Theme-Menue).
 #pragma once

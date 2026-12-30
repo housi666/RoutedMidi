@@ -1,5 +1,5 @@
-RoutedMidi v0.2.11.2 · Build 98 · 29.11.2026 11:48 · Phase 1 (Pre-Alpha)
-RoadMap · Stand: 29.11.2026 (v0.2.11.2) · kurz und knapp
+RoutedMidi v0.2.11.5 · Build 101 · 30.12.2026 16:56 · Phase 1 (Pre-Alpha)
+RoadMap · Stand: 30.12.2026 (v0.2.11.5) · kurz und knapp
 Zeiten = Schweizer Zeit · Aufwand = Richtwert · Umsetzung erst nach Freigabe durch Housi
 
 Aufbau wie Housi-Shuttered (VST3 und Standalone, Windows, Reaper, GitHub).
@@ -11,7 +11,7 @@ FAHRPLAN
 --------
 [x] Phase 0  Machbarkeit und Projektgerüst (aktuell, 1–2 Tage)
 [ ] Phase 1  Core und VST3-Grundgerüst, MIDI-Ausgabe, Test in Reaper (1–2 Wochen)
-             → PAUSE seit 28.11.2026, bis Housi die Kabel hat (danach zuerst Reaper-Test mit dem DNAfx). Stand Build 98 (Oberflaeche mit Displays, Presets, Tuner, Preset-Namen aus dem DNAfx-Ordner, LED-Lauftext). Installer und Update-Button vorhanden. Reaper-Test (21.11.2026): MIDI-Eingaben kommen in Reaper an (Spur scharf, Play) und die MIDI-Aufnahme klappt. Offen: Test mit dem echten DNAfx (Kabel fehlen). CI-Workflow angelegt, wartet auf GitHub-Abrechnung
+             → PAUSE seit 28.11.2026, bis Housi die Kabel hat (danach zuerst Reaper-Test mit dem DNAfx). Stand Build 101 (Oberflaeche mit Displays, Presets, Tuner, Preset-Namen aus dem DNAfx-Ordner, LED-Lauftext). Installer und Update-Button vorhanden. Reaper-Test (21.11.2026): MIDI-Eingaben kommen in Reaper an (Spur scharf, Play) und die MIDI-Aufnahme klappt. Offen: Test mit dem echten DNAfx (Kabel fehlen). CI-Workflow angelegt, wartet auf GitHub-Abrechnung
              → MIDI-Weg, Reihenfolge (21.11.2026): 1. Das Plugin muss in der DAW (Reaper) funktionieren. 2. Dann DAW an Plugin (MIDI von der Spur ins Plugin). 3. Von der DAW zum DNAfx laeuft der Weg einfach ueber Reaper und das Interface, dafuer braucht RoutedMidi keine Funktion. Kabel (DNAfx, StudioLive) dienen spaeter nur zur Ueberpruefung. Pruefablauf: Reaper-Test.md
 [ ] Phase 2  Piano Roll Grundfunktion (2–4 Wochen)
 [ ] Phase 3  Geräteprofil DNAfx Git Pro: Presets und CCs (1–2 Wochen)
@@ -40,7 +40,7 @@ WICHTIG
 [ ]
 
 MITTEL
-[~] Icon erstellen (Plugin/Standalone-App, Installer, Magenta-Akzent, Carbon-Stil): erstellt in v0.2.10.15 (Logos\RoutedMidi-Icon.svg, RoutedMidi-Icon-1024.png, RoutedMidi.ico). Offen: in Plugin, Standalone-App und Installer einbauen
+[~] Icon erstellen (Plugin/Standalone-App, Installer, Magenta-Akzent, Carbon-Stil): erstellt in v0.2.10.15, am 29.11.2026 (v0.2.11.3) ersetzt durch das RM in der Schrift Hypik (Vorlage Housi: Claude Plugins\Logos\RoutedMidi Schriftzug und Icon.svg), gleicher Aufbau (Carbon, Magenta, Leuchten, Glanz). Dateien: Logos\RoutedMidi-Icon.svg, RoutedMidi-Icon-1024.png, RoutedMidi.ico (16 bis 256). Offen: in Plugin, Standalone-App und Installer einbauen
 [ ]
 [ ]
 [ ]
@@ -64,12 +64,15 @@ OPTIONAL
 [ ]
 
 ZUKUNFT
-[ ] Lizenz Titel-Schrift "Over There" (Imagex 2013, laut Datei "Free for personal use ONLY"): vor der oeffentlichen Verteilung klaeren (Autor fragen oder Grafik ersetzen). Titel im Plugin sind nur Umrisse, die Schriftdatei liegt nicht im Projekt (Logos\Lizenz-Hinweis.txt)
+[x] Lizenz Titel-Schrift "Over There" (Imagex 2013, laut Datei "Free for personal use ONLY"): vor der oeffentlichen Verteilung klaeren (Autor fragen oder Grafik ersetzen). Erledigt 29.11.2026 (v0.2.11.3): Titel und Icon ersetzt durch die Schrift Hypik von Matt Cole Wilson, frei fuer private und kommerzielle Nutzung (Logos\Hypik-Lizenz.txt, Logos\Lizenz-Hinweis.txt)
+[ ] Nennung des Autors der Schrift Hypik (freiwillig, Lizenz verlangt es nicht): "Schrift Hypik von Matt Cole Wilson, mattcolewilson.com" im Rechtstexte-Fenster, wenn es gebaut wird (C)
+[ ] Titel oben links: der Hypik-Schriftzug ist flacher als der alte (11,5 : 1 statt 7,3 : 1) und erscheint im Platz 380 x 52 nur ca. 33 hoch. In Reaper pruefen, ob der Platz angepasst werden soll (C)
 [~] Tuner-Knopf (v0.2.10.2): sendet bei jedem Klick CC 27 = 127, keine Null-Funktion. Am Geraet ohne Kabel geprueft: Tuner mit gehaltener Taste D, Ende mit A, B, C oder D. Offen: Test in Reaper mit der MIDI-Spur RM, ob das Geraet auf CC 27 = 127 reagiert
 [~] Preset-Namen des DNAfx aus dem Ordner lesen (beschlossen 22.11.2026, Grundfunktion eingebaut in v0.2.9.1: Kanal-Display und EFFEKT zeigen den DNAfx-Namen, solange kein eigener Name vergeben ist; Ordner steht in der Einstellungsdatei unter dnaPresetDir, noch ohne Einstellungsfenster, alle 10 s neu gelesen): Das Plugin liest die .hb-Dateien aus C:\Program Files (x86)\Thomann GmbH\DNAfx GiT Pro\file (nur lesen, nie schreiben). Dateiname = Bank + Buchstabe + Name, z. B. 64D CALI NO RV.hb, 01 bis 64 mit je A bis D (256 Plaetze). Der Name steht auch in der Datei (JSON, Feld Preset102); der Dateikopf preset_name ist ueberall abc und taugt nicht. Zu klaeren: Ordner einstellbar machen (Standort kann abweichen), Anzeige im Kanal-Display neben Bank und LED, Verhalten wenn der Ordner fehlt oder gesperrt ist
 [ ] Abklaerung: Koennen Preset-Aenderungen (Name, Reihenfolge, Zuordnung) aus RoutedMidi fuer den Import in der DNAfx-Software stattfinden? Das heisst: Kann man .hb-Dateien ausserhalb der Software ablegen oder aendern und in der DNAfx-Software importieren (Ordner file, Funktion COMPUTER), oder ueberschreibt die Software den Ordner beim Start (alle Dateien trugen am 22.11.2026 16:02 denselben neuen Zeitstempel)? Erst klaeren, dann entscheiden, ob RoutedMidi je schreibt
 [ ] Design an das DNAfx-Display anpassen: bei der Implementierung das Plugin-Design an das Display des DNAfx angleichen, SysEx entfaellt (DNAfx hat kein SysEx, geklaert 22.11.2026)
-[x] Umlaute in allen Texten: erledigt in v0.2.8.0 (alle Anzeigetexte der App mit echten Umlauten ueber de(), Schweizer Schreibweise ohne ss-Zeichen). Offen: Text des Installers (installer\RoutedMidi.iss) noch mit ae/oe/ue, braucht UTF-8-Datei fuer Inno Setup
+[x] Umlaute in allen Texten: erledigt in v0.2.8.0 (alle Anzeigetexte der App mit echten Umlauten ueber de(), Schweizer Schreibweise ohne ss-Zeichen). Text des Installers (installer\RoutedMidi.iss) erledigt in v0.2.11.4 (UTF-8 mit BOM)
+[~] Installer (v0.2.11.4, Auftrag Housi 30.12.2026 ueber den Shuttered-Chat): keine Nachfrage mehr zur Reaper-Plugin-Liste, Abschlussfenster "Wie weiter?" mit Schliessen, DAW oeffnen (Reaper), Standalone oeffnen (RoutedMidi). Kompiliert. Offen: mit dem echten Setup pruefen (alle drei Knoepfe; Reaper findet das neue Plugin ohne Zuruecksetzen der Liste)
 [ ] Startanimation (optional): kurze Animation beim Oeffnen des Plugins, z. B. Displays leuchten nacheinander auf oder Logo-Einblendung. Der freie Platz oben im Hauptfenster (40) ist fuer Logos vorgesehen
 [ ] DNAfx MIDI-Einstellungen (Stand Foto 21.11.2026, Firmware V1.1.0): Menue MIDI SETTING mit den Seiten MIDI IN und MIDI OUT, jeweils MIDI CHANNEL CH.1, OMNI MODE OFF, SYNC CLOCK OFF. Folge: Plugin sendet an das Geraet auf Kanal 1 (Omni OFF, andere Kanaele werden ignoriert), Kanal einstellbar machen. Das Geraet sendet auf Kanal 1 zurueck, die MIDI-OUT-Anzeige im Plugin soll das erwarten. Quelle DIN/USB ist nicht im Menue zu sehen, noch zu klaeren
 [ ] DNAfx Sync Clock OFF: Das Geraet ignoriert MIDI-Clock. Zeitgesteuerte Wechsel muessen vom Plugin kommen. Tempo am Geraet nur per Tap Tempo oder CC, spaeter pruefen

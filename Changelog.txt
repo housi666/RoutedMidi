@@ -3,6 +3,24 @@ Neueste Version zuerst. Zeiten = Schweizer Zeit
 
 ** PRE-ALPHA **
 
+v0.2.11.5 · Build 101 · 30.12.2026 16:56
+- fix: build.bat hat wieder Windows-Zeilenenden (CRLF). Vorher erschien beim Start die Meldung 'Der Befehl "RoutedMidi" ist entweder falsch geschrieben', der Build lief trotzdem durch
+- intern: Programmcode und Installer unveraendert gegenueber Build 100
+
+v0.2.11.4 · Build 100 · 30.12.2026 16:48
+- besser: Installer: die Nachfrage "Reaper-Plugin-Liste zuruecksetzen" ist weg, die Liste (reaper-vstplugins64.ini) wird beim Installieren nicht mehr geloescht. Beim Deinstallieren bleibt es wie bisher
+- neu: Installer: Abschlussfenster "Wie weiter?" mit Schliessen (vorausgewaehlt), DAW oeffnen (Reaper) und Standalone oeffnen (RoutedMidi). Reaper erscheint nur, wenn es gefunden wird und das Plugin installiert wurde, Standalone nur, wenn die App installiert wurde. Ersetzt die bisherige Auswahlseite
+- besser: Installer findet Reaper auch ausserhalb des Standardorts (ueber die Registry)
+- fix: Umlaute in den Texten des Installers (Datei jetzt UTF-8 mit BOM)
+- intern: Vorbild Shuttered v1.4.10. Stilles Zuruecksetzen fuer alte Plugin-Namen entfaellt, RoutedMidi hiess als Plugin nie anders. Skript kompiliert, das Setup selbst ist noch nicht durchgeklickt. Programmcode unveraendert
+
+v0.2.11.3 · Build 99 · 29.11.2026 13:57
+- besser: neuer Titel RoutedMidi oben links: Schriftzug ROUTEDMIDI in der Schrift Hypik (Vorlage Housi, Claude Plugins\Logos\RoutedMidi Schriftzug und Icon.svg). Farbverlauf, Glas, Glanz und Lichtband wie bisher. Datei Logos\RoutedMidi-Titel.svg ersetzt
+- besser: neues Icon: RM in der Schrift Hypik, Aufbau wie bisher (Carbon, Magenta, Leuchten, Glanz, Rand). Logos\RoutedMidi-Icon.svg, RoutedMidi-Icon-1024.png und RoutedMidi.ico (16 bis 256) ersetzt. Noch nicht in Plugin und Installer eingebaut
+- intern: Schrift "Over There" (nur privat erlaubt) damit abgeloest. Hypik ist frei fuer private und kommerzielle Nutzung, neu Logos\Hypik-Lizenz.txt, Logos\Lizenz-Hinweis.txt angepasst
+- intern: RoadMap: Lizenzpunkt Over There erledigt, neu: Nennung des Autors im Rechtstexte-Fenster (freiwillig) und Pruefung der Titelgroesse in Reaper (der Schriftzug ist flacher als der alte)
+- intern: Version und Build in den Dateikoepfen und in CMakeLists.txt nachgefuehrt
+
 v0.2.11.2 · Build 98 · 29.11.2026 11:48
 - intern: Git neu aufgesetzt (F15, Variante A, Entscheid Housi): neuer erster Commit nur mit den Projektdateien (Quellcode, Dokumente, Logos, Installer-Skript, build.bat, Workflow). Der alte Commit mit build\, .rpp\, fertig\ und installer\Output\ ist entfernt, noch nichts war hochgeladen
 - intern: Workflow-Ordner .github\workflow in .github\workflows umbenannt (F16), damit GitHub ihn findet. Er laeuft erst nach Klaerung der Abrechnung

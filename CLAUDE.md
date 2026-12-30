@@ -1,4 +1,4 @@
-RoutedMidi v0.2.11.2 · Build 98 · 2026-11-29 · CLAUDE.md
+RoutedMidi v0.2.11.5 · Build 101 · 2026-12-30 · CLAUDE.md
 
 # RoutedMidi
 
@@ -6,7 +6,7 @@ MIDI-Plugin (VST3 + Standalone, Windows, Reaper) zur Steuerung von Gitarren-Effe
 Repo: github.com/housi666/RoutedMidi. Gemeinsame Regeln: ..\CLAUDE.md
 
 ## Stand
-- Pre-Alpha (Phase 1), aktuell v0.2.11.2 · Build 98. Pause seit 28.11.2026, bis die Kabel da sind; danach zuerst der Reaper-Test mit dem DNAfx.
+- Pre-Alpha (Phase 1), aktuell v0.2.11.5 · Build 101. Pause seit 28.11.2026, bis die Kabel da sind; danach zuerst der Reaper-Test mit dem DNAfx.
 - Fahrplan, offene Punkte und Ideen stehen in RoadMap.txt: zuerst lesen. Details zu jeder Version in Changelog.txt.
 - In Reaper getestet: MIDI kommt im Plugin an, Aufnahme klappt. Test mit dem echten DNAfx steht noch aus.
 
@@ -31,5 +31,5 @@ Repo: github.com/housi666/RoutedMidi. Gemeinsame Regeln: ..\CLAUDE.md
 - Akzent Magenta, Theme Carbon (Gerät „H&B DNAfx GiT Pro“ → Theme „CARBON DNA“). Knopffarben: Kanal Indigo #4b3fd0,
   Übersicht Blau #2a6bff, MIDI IN Violett #9040f0, MIDI OUT Neonpink #ff2d78, Host/Housi Wein #8a1538, Zustand Petrol #1ba3a8,
   Theme Magenta #d01fd0, Tuner Grün #22b04a.
-- Display-Schrift Russo One (OFL), sonst Inter. Lizenz der Titelschrift „Over There“ vor öffentlicher Verteilung klären.
+- Display-Schrift Russo One (OFL), sonst Inter. Titel und Icon in der Schrift Hypik (Matt Cole Wilson, frei auch kommerziell, nur Umrisse; Logos\Hypik-Lizenz.txt). „Over There“ ersetzt am 29.11.2026.
 - GitHub-Actions-Workflow wartet auf Klärung der Abrechnung.

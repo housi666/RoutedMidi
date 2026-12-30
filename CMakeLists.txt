@@ -1,4 +1,4 @@
-# RoutedMidi v0.2.11.2 · Build 98 · 29.11.2026 · Pre-Alpha (Phase 1)
+# RoutedMidi v0.2.11.5 · Build 101 · 30.12.2026 · Pre-Alpha (Phase 1)
 # Aufbau wie Housi-Shuttered (JUCE 8.0.4, VST3 + Standalone, Windows).
 cmake_minimum_required(VERSION 3.22)
 
@@ -11,8 +11,8 @@ set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
 #    - bei "update": dritte Zahl +1, letzte Zahl wieder 0
 #  BUILD: fortlaufend von Hand hochzählen (Regelwerk, keine Zeitstempel)
 # =====================================================================
-project(RoutedMidi VERSION 0.2.11.2)
-set(ROUTEDMIDI_BUILD 98)
+project(RoutedMidi VERSION 0.2.11.5)
+set(ROUTEDMIDI_BUILD 101)
 set(ROUTEDMIDI_PHASE PreAlpha)
 
 message(STATUS "RoutedMidi v${PROJECT_VERSION} ${ROUTEDMIDI_PHASE} (Build ${ROUTEDMIDI_BUILD})")

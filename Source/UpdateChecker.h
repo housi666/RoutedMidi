@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.2 · Build 98 · 29.11.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.5 · Build 101 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Update-Prüfung: nur auf Knopfdruck, liest das neueste GitHub-Release.
 // Es wird nichts automatisch heruntergeladen oder ausgeführt.
 #pragma once
