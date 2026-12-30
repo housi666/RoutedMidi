@@ -7,7 +7,7 @@ v0.2.11.9 · Build 105 · 30.12.2026 18:03
 - neu: Fenster Rechtstexte mit den Reitern Nutzungsbedingungen, Datenschutz und Lizenzen. Die beiden bisher gesperrten Knoepfe im Support-Fenster oeffnen es am passenden Reiter
 - neu: Quellenhinweis zur Logo-Schrift Hypik im Reiter Lizenzen (Regel P59)
 - besser: Tipp zum Support nennt die Rechtstexte
-- intern: Text in Rechtstexte.txt im Projektordner (UTF-8, wird eingebettet), Entwurf von Claude, von Housi zu pruefen (F18). Neue Datei Source\LegalWindow.h. Mit dem Compiler geprueft, noch nicht gebaut
+- intern: Text in Rechtstexte.txt im Projektordner (UTF-8, wird eingebettet), Entwurf von Claude, von Housi zu pruefen (F18). Neue Datei Source\LegalWindow.h. Gebaut am 30.12.2026 18:23, ohne Fehler und Warnungen
 - intern: Veroeffentlichen-Skript veroeffentlichen.ps1 (Regel P60): prueft Git-Stand, Setup und Defender, legt das Release an, vergleicht die Pruefsumme und loescht erst danach alte Releases. Das neueste und das vorletzte bleiben, die Tags bleiben alle. Mit -Probelauf wird nur angezeigt. Getestet in einer Kopie ohne Zugriff auf GitHub-Releases, noch nicht mit einem echten Release
 
 v0.2.11.8 · Build 104 · 30.12.2026 17:59
