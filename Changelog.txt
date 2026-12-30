@@ -6,7 +6,7 @@ Neueste Version zuerst. Zeiten = Schweizer Zeit
 v0.2.11.7 · Build 103 · 30.12.2026 17:32
 - intern: unbenutzten Code entfernt (wie Shuttered und Drummed): queueNote mit der alten Note-Off-Technik nach 100 ms, describe, anyLitBefore, setGlow, folderFound, count (Preset-Namen), numBanks, numPrograms. presetMessages, Tap Tempo, Play und Stop bleiben fuer das DNAfx
 - intern: Projektordner aufgeraeumt (auf Anweisung von Housi in den Papierkorb): Releases\ (Notizen zu 0.1.0), Logos\Housi-Logo-Weiss.svg, Logos\Housi-Logo-Schwarz.svg
-- intern: Quellcode mit dem Compiler geprueft (keine Fehler, keine Warnungen), noch nicht gebaut
+- intern: Quellcode mit dem Compiler geprueft (keine Fehler, keine Warnungen), gebaut am 30.12.2026, Setup mit Defender geprueft (kein Fund)
 
 v0.2.11.6 · Build 102 · 30.12.2026 17:13
 - neu: RM-Icon ist eingebaut: Standalone-App (Fenster, Taskleiste, Explorer), Plugin-Ordner und Installer

@@ -182,5 +182,5 @@ Klein
 - [x] Projektgerüst angelegt, Dateien auf dem Desktop (17.11.2026)
 - [x] RoutedMidi-Hauptakzent: Magenta (19.11.2026)
 - [x] Housi-Logo klein unten rechts (v0.2.10.0): Logos\Housi-Logo-Weiss.svg ist eingebettet, die schwarze Fassung liegt als Reserve im Ordner Logos (fuer ein spaeteres helles Theme) (22.11.2026)
-- [x] Unbenutzten Code entfernt wie in Shuttered und Drummed (v0.2.11.7, 8 Stellen), Projektordner aufgeraeumt. Beim naechsten Build pruefen: LED-Klick sendet Note On und Note Off (30.12.2026)
+- [x] Unbenutzten Code entfernt wie in Shuttered und Drummed (v0.2.11.7, 8 Stellen), Projektordner aufgeraeumt. Gebaut mit Build 103. Offen: im Programm pruefen, LED-Klick sendet Note On und Note Off (30.12.2026)
 - [x] Neues Housi-Logo im Knopf unten rechts (v0.2.11.6): Logos\Housi-Logo-Neu-Weiss.svg, Vorlage Drummed\Housi Logo.svg (Housi). Alte Fassung (Housi-Logo-Weiss.svg, Housi-Logo-Schwarz.svg) am 30.12.2026 in den Papierkorb (Auftrag Housi)
