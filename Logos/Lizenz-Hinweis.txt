@@ -1,7 +1,8 @@
-RoutedMidi v0.2.11.5 · Build 101 · 30.12.2026 · Pre-Alpha (Phase 1)
+RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 · Pre-Alpha (Phase 1)
 Titel RoutedMidi-Titel.svg und Icon RoutedMidi-Icon.svg (dazu RoutedMidi-Icon-1024.png und RoutedMidi.ico): Buchstaben der Schrift
 "Hypik" von Matt Cole Wilson (https://mattcolewilson.com), nur Umrisse, die Schriftdatei liegt nicht im Projekt und wird nicht mitgeliefert.
 Lizenz laut Readme (Hypik-Lizenz.txt): frei fuer private und kommerzielle Nutzung. Verboten ist nur, die Schriftdatei gegen Geld weiterzugeben.
 RoutedMidi gibt die Schrift nicht weiter. Nennung des Autors freiwillig, vorgesehen im Rechtstexte-Fenster. Stand 29.11.2026: geklaert.
 Vorher (bis v0.2.11.2): Titel und Icon in der Schrift "Over There" (Imagex 2013, "Free for personal use ONLY"), ersetzt am 29.11.2026.
-Housi-Logo-Weiss.svg / Housi-Logo-Schwarz.svg: eigenes Logo von Housi (Weiss wird im Plugin unten rechts gezeigt).
+Housi-Logo-Neu-Weiss.svg: eigenes Logo von Housi (Vorlage Drummed\Housi Logo.svg, 19.12.2026), wird im Plugin unten rechts gezeigt.
+Housi-Logo-Weiss.svg / Housi-Logo-Schwarz.svg: alte Fassung, seit v0.2.11.6 nicht mehr verwendet.

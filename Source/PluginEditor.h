@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.5 · Build 101 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Platzhalter-Oberfläche. Das Design wird später besprochen (F13, Designkonzept.md).
 #pragma once
 
@@ -76,7 +76,7 @@ private:
     bool themePressed = false, devicePressed = false;
     juce::Rectangle<int> displayBounds, overviewBounds, infoBoundsA, infoBoundsB, topBounds;
     juce::Image weaveTile;           // Kohlefasergewebe
-    std::unique_ptr<juce::Drawable> housiLogo;   // Housi-Logo (Logos\Housi-Logo-Weiss.svg), wird im Knopf unten rechts gezeichnet
+    std::unique_ptr<juce::Drawable> housiLogo;   // Housi-Logo (Logos\Housi-Logo-Neu-Weiss.svg), wird im Knopf unten rechts gezeichnet
     juce::Rectangle<float> titleArea;   // Platz des Titels RoutedMidi (Entwurfskoordinaten), in resized() berechnet
     juce::Path titlePath;            // Umrisse des Titels in Entwurfskoordinaten (einmal berechnet)
     std::unique_ptr<juce::Drawable> titleLogo;   // Titel RoutedMidi oben links (Logos\RoutedMidi-Titel.svg)

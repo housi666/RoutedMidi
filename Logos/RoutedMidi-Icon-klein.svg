@@ -1,0 +1,12 @@
+<!-- RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 · Icon RM fuer kleine Groessen (16 bis 32 px): RM hoeher gezogen, ohne Leuchten (Schrift Hypik von Matt Cole Wilson, nur Umrisse, Lizenz: Hypik-Lizenz.txt) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="32" height="32">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c3246"/><stop offset="1" stop-color="#0d1016"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="992" height="992" rx="200" fill="url(#bg)"/>
+  <g transform="translate(512 512) scale(1.12 2.6) translate(-512 -512)">
+    <path transform="translate(-150.884 -617.325) scale(8.50723)" d="M 65.978566,136.89396 82.31214,120.56038 H 56.594698 l -24.518001,24.518 h 11.676919 l 5.856097,-5.8561 5.856098,5.8561 H 67.14273 l -8.184426,-8.18442 z m -10.548032,-3.4925 9.34859,-9.34859 h 2.328328 l -9.313312,9.34859 z m 28.610209,-12.98219 -24.518001,24.518 H 71.19966 l 21.025509,-21.02551 h 2.328328 l -21.025508,21.02551 h 11.676918 l 21.025513,-21.02551 h 2.32832 l -21.025505,21.02551 h 11.676918 l 24.553277,-24.518 z" fill="#ff4fb3"/>
+  </g>
+</svg>

@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.5 · Build 101 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 · Pre-Alpha (Phase 1)
 #include "PluginEditor.h"
 #include "MidiModel.h"
 #include "Settings.h"
@@ -55,14 +55,14 @@ RoutedMidiEditor::RoutedMidiEditor (RoutedMidiProcessor& p)
     addAndMakeVisible (updateLabel);
 
     weaveTile = RoutedMidi::makeWeaveTile();
-    housiLogo = juce::Drawable::createFromImageData (BinaryData::HousiLogoWeiss_svg, (size_t) BinaryData::HousiLogoWeiss_svgSize);
+    housiLogo = juce::Drawable::createFromImageData (BinaryData::HousiLogoNeuWeiss_svg, (size_t) BinaryData::HousiLogoNeuWeiss_svgSize);
 
     // Housi-Logo unten rechts als Knopf (Display-Stil, Farbe Wein wie HOST). Zeigt nur die Druck-Rueckmeldung; eine Aktion ist noch nicht festgelegt.
     housiButton.setTooltip ("Housi");
     housiButton.setIcon ([this] (juce::Graphics& g, juce::Rectangle<float> r, juce::Colour)
     {
         if (housiLogo != nullptr)
-            housiLogo->drawWithin (g, r, juce::RectanglePlacement::centred | juce::RectanglePlacement::onlyReduceInSize, 1.0f);
+            housiLogo->drawWithin (g, r.expanded (5.0f, 0.0f), juce::RectanglePlacement::centred | juce::RectanglePlacement::onlyReduceInSize, 1.0f);
     });
     housiButton.onClick = [this] { startTicker (TickerMode::once); };   // LED-Lauftext: ROUTEDMIDI BY BLUEMLIFIGGER HOUSI
 

@@ -3,6 +3,13 @@ Neueste Version zuerst. Zeiten = Schweizer Zeit
 
 ** PRE-ALPHA **
 
+v0.2.11.6 · Build 102 · 30.12.2026 17:13
+- neu: RM-Icon ist eingebaut: Standalone-App (Fenster, Taskleiste, Explorer), Plugin-Ordner und Installer
+- neu: neues Housi-Logo im Knopf unten rechts (Vorlage Drummed\Housi Logo.svg), hell eingefaerbt. Klick wie bisher: LED-Lauftext
+- besser: Icon in 16 bis 32 px mit hoeherem RM ohne Leuchten, vorher war dort nur ein rosa Balken zu sehen. Ab 48 px unveraendert
+- fix: RoutedMidi.ico speichert die Groessen bis 128 px im klassischen Format, manche Programme zeigten sonst nur Rauschen
+- intern: neue Dateien Logos\RoutedMidi-Icon-klein.svg, RoutedMidi-Icon-klein-32.png, Housi-Logo-Neu-Weiss.svg. Icon-Erzeugung und Installer-Skript geprueft, noch nicht gebaut
+
 v0.2.11.5 · Build 101 · 30.12.2026 16:56
 - fix: build.bat hat wieder Windows-Zeilenenden (CRLF). Vorher erschien beim Start die Meldung 'Der Befehl "RoutedMidi" ist entweder falsch geschrieben', der Build lief trotzdem durch
 - intern: Programmcode und Installer unveraendert gegenueber Build 100

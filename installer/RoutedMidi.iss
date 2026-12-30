@@ -1,4 +1,4 @@
-﻿; RoutedMidi v0.2.11.5 · Build 101 · 2026-12-30
+﻿; RoutedMidi v0.2.11.6 · Build 102 · 2026-12-30
 ; Installer fuer RoutedMidi (Inno Setup 6 oder 7)
 ; Aufbau wie Housi-Shuttered. Updates: gleiche AppId -> neue Version ersetzt die alte
 ; (Installer einfach neu starten, Einstellungen bleiben erhalten).
@@ -36,6 +36,7 @@ DefaultGroupName={#AppName}
 DisableProgramGroupPage=yes
 OutputDir=Output
 OutputBaseFilename=RoutedMidi-Setup-v{#AppVersion}-Build{#AppBuild}
+SetupIconFile=..\Logos\RoutedMidi.ico
 UninstallDisplayIcon={app}\{#AppName}.exe
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible

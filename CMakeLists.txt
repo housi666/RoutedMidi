@@ -1,4 +1,4 @@
-# RoutedMidi v0.2.11.5 · Build 101 · 30.12.2026 · Pre-Alpha (Phase 1)
+# RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 · Pre-Alpha (Phase 1)
 # Aufbau wie Housi-Shuttered (JUCE 8.0.4, VST3 + Standalone, Windows).
 cmake_minimum_required(VERSION 3.22)
 
@@ -11,8 +11,8 @@ set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
 #    - bei "update": dritte Zahl +1, letzte Zahl wieder 0
 #  BUILD: fortlaufend von Hand hochzählen (Regelwerk, keine Zeitstempel)
 # =====================================================================
-project(RoutedMidi VERSION 0.2.11.5)
-set(ROUTEDMIDI_BUILD 101)
+project(RoutedMidi VERSION 0.2.11.6)
+set(ROUTEDMIDI_BUILD 102)
 set(ROUTEDMIDI_PHASE PreAlpha)
 
 message(STATUS "RoutedMidi v${PROJECT_VERSION} ${ROUTEDMIDI_PHASE} (Build ${ROUTEDMIDI_BUILD})")
@@ -47,6 +47,9 @@ juce_add_plugin(RoutedMidi
     NEEDS_MIDI_OUTPUT         TRUE
     IS_MIDI_EFFECT            TRUE
     COPY_PLUGIN_AFTER_BUILD   FALSE
+    # Icon fuer App und Plugin: ab 48 px das grosse, bis 32 px die eigene kleine Fassung
+    ICON_BIG                  "${CMAKE_CURRENT_SOURCE_DIR}/Logos/RoutedMidi-Icon-1024.png"
+    ICON_SMALL                "${CMAKE_CURRENT_SOURCE_DIR}/Logos/RoutedMidi-Icon-klein-32.png"
     VST3_CATEGORIES           Fx
 )
 
@@ -56,7 +59,7 @@ juce_add_binary_data(RoutedMidiFonts SOURCES
     ../Fonts/Inter-Bold.ttf
     ../Fonts/RussoOne-Regular.ttf
     Logos/RoutedMidi-Titel.svg
-    Logos/Housi-Logo-Weiss.svg
+    Logos/Housi-Logo-Neu-Weiss.svg
 )
 
 target_sources(RoutedMidi PRIVATE

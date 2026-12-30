@@ -1,4 +1,4 @@
-// RoutedMidi v0.2.11.5 · Build 101 · 30.12.2026 · Pre-Alpha (Phase 1)
+// RoutedMidi v0.2.11.6 · Build 102 · 30.12.2026 · Pre-Alpha (Phase 1)
 // Gluehbirnen-Knopf und Tipps-Fenster (Vorlage nach Regelwerk, Vorbild StageMate): Titel "Tipps", Hinweis auf Claude (KI),
 // Knopf "Tutorial" (gesperrt bis zur Prerelease-Phase), "Alle aufklappen"/"Alle zuklappen",
 // zuerst die Kategorie "Diese Seite: RoutedMidi" (aufgeklappt), zuletzt "Allgemein" (zugeklappt).
