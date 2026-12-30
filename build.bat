@@ -122,7 +122,6 @@ echo.
 echo BUILD ERFOLGREICH!  RoutedMidi %VER% %PHASE% (Build %BLD%)
 echo Alles liegt im Ordner "fertig".
 echo.
-start "" "%cd%\fertig"
 pause
 exit /b 0
 
