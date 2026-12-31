@@ -53,6 +53,13 @@ juce_add_plugin(RoutedMidi
     VST3_CATEGORIES           Fx
 )
 
+# JUCE erzeugt die Dateiversion (Eigenschaften > Details) sonst nur neu, wenn sich das Icon aendert (Vorbild Shuttered)
+if(WIN32)
+    get_target_property(ROUTEDMIDI_INFO_FILE RoutedMidi JUCE_INFO_FILE)
+    get_target_property(ROUTEDMIDI_GEN_DIR RoutedMidi JUCE_GENERATED_SOURCES_DIRECTORY)
+    add_custom_command(OUTPUT "${ROUTEDMIDI_GEN_DIR}/RoutedMidi_resources.rc" APPEND DEPENDS "${ROUTEDMIDI_INFO_FILE}")
+endif()
+
 # Schriften liegen gemeinsam fuer alle Plugins in "Claude Plugins\Fonts" (eine Ebene ueber dem Projektordner)
 juce_add_binary_data(RoutedMidiFonts SOURCES
     ../Fonts/Inter-Regular.ttf

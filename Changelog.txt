@@ -7,6 +7,7 @@ v0.2.11.11 · Build 107 · 30.12.2026 18:46
 - fix: Standalone-App: geaenderte Einstellungen (Fenstergroesse, automatische Updates, Sperre, Geraet, Theme) gingen beim Beenden verloren, weil JUCE seine eigene Kopie der Datei zurueckschrieb. Sie werden jetzt ueber diese Kopie gespeichert. Das Plugin war nicht betroffen
 - intern: Testergebnis von Housi nachgefuehrt (v0.2.11.9): Update samt Abschlussfenster, LED-Knopf, Namensfeld, Titel und Rechtstexte-Fenster passen
 - intern: build.bat oeffnet nach dem Build kein Explorer-Fenster mehr (Regel P68)
+- fix: Dateiversion (Eigenschaften, Details) von App und Plugin wird bei jeder neuen Version neu erzeugt, bisher nur bei geaendertem Icon (Vorbild Shuttered). JUCE kennt dort nur drei Zahlen, also 0.2.11
 - intern: mit dem Compiler geprueft, noch nicht gebaut. Das neue Icon mit Regenbogenverlauf kommt nach Freigabe in dieselbe Version
 
 v0.2.11.10 · Build 106 · 30.12.2026 18:26
