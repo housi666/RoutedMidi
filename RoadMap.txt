@@ -81,6 +81,7 @@ ZUKUNFT
 [ ] Theme-Light-Modus (später)
 [ ] Weitere Geraete und weitere Themes je Geraet (je ein Knopf in der Auswahl), Farben der sieben Displays je Theme
 [ ] Evtl. spaeter: Theme Leiterplatte (zusaetzlich zu Carbon), Entwurf bei Shuttered (Hinweis Housi 30.12.2026 ueber den Chat Plugins Allgemein; nicht beschlossen, ob und wann ist offen). Durchsichtige Glasplatten mit Schrauben ueber dunkler Leiterplatte, Glas-Potis mit leuchtendem Ring. Die Glas-Potis sollen auch im Theme Carbon verfuegbar sein (Housi 30.12.2026). Unterlagen, nur lesen: ..\Shuttered\Leiterplatten-Theme-Info.md, ..\Shuttered\Entwurf-Leiterplatten-Theme.svg
+[ ] Spaeter abklaeren: Wuerde Unity Vorteile bringen? (Auftrag Housi ueber den Chat Plugins Allgemein, fuer alle Programme, eingetragen 01.01.2027)
 [ ] LED-Feld: Farben und Bedeutung festlegen (grün aktiv, rot inaktiv, blau nicht belegt), Belegungsliste
 [ ] Display: Umschaltung auf Geräteeffekt oder handbeschrifteten Kanal
 [ ] GitHub-Actions-Workflow: läuft erst wieder nach Klärung der Abrechnung
